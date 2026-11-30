@@ -1,9 +1,9 @@
 # Optionary
 
 - Package: `Optionary`
-- Version: `0.2.2-pr.3`
+- Version: `0.2.2-pr.10`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/tree/Branch.pull-95-merge.Sha.bd64dc2ee7f58bdf28d99505d3fa99a26bc57760/src/Optionary)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/tree/Branch.pull-95-merge.Sha.ff80f58cebdc0da66625f63039dad54de9f9a1f3/src/Optionary)
 - NuGet: [Optionary](https://www.nuget.org/packages/Optionary)
 
 ## Namespaces
