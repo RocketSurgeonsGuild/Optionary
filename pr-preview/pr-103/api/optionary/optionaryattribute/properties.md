@@ -14,7 +14,7 @@ Declares the configuration section of an options class. Optionary's source gener
 - Name: `KeyStyle`
 - Modifiers: `get; set`
 - Returns: [ConfigurationKeyStyle](/Optionary/pr-preview/pr-103/api/optionary/configurationkeystyle.md)
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-103-merge.Sha.343f80d2caee4ca4f155cbb5ac44e0ce86024bfd/src/Optionary/OptionaryAttribute.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-103-merge.Sha.3d0fcdce0fc7855e76d4ed59750882bf7073e643/src/Optionary/OptionaryAttribute.cs)
 
 How the configuration keys are spelled: those of every bound property and constructor parameter of the options type and of the object types nested in it, and the default section path derived from the type name. The default is [ConfigurationKeyStyle.Undefined](/Optionary/pr-preview/pr-103/api/optionary/configurationkeystyle/fields.md), which keeps the declared names. See [ConfigurationKeyStyle](/Optionary/pr-preview/pr-103/api/optionary/configurationkeystyle.md).
 
@@ -29,7 +29,7 @@ public ConfigurationKeyStyle KeyStyle { get; set; }
 - Name: `RegisterOptions`
 - Modifiers: `get; set`
 - Returns: `bool`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-103-merge.Sha.343f80d2caee4ca4f155cbb5ac44e0ce86024bfd/src/Optionary/OptionaryAttribute.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-103-merge.Sha.3d0fcdce0fc7855e76d4ed59750882bf7073e643/src/Optionary/OptionaryAttribute.cs)
 
 Whether to register `IOptions<T>` for the type. `false` only describes the section in the schema. The default is `true`.
 
@@ -44,7 +44,7 @@ public bool RegisterOptions { get; set; }
 - Name: `Section`
 - Modifiers: `nullable` `get`
 - Returns: `string?`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-103-merge.Sha.343f80d2caee4ca4f155cbb5ac44e0ce86024bfd/src/Optionary/OptionaryAttribute.cs#L50)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-103-merge.Sha.3d0fcdce0fc7855e76d4ed59750882bf7073e643/src/Optionary/OptionaryAttribute.cs#L50)
 
 The section path, or `null` for the one derived from the type name.
 
@@ -59,7 +59,7 @@ public string? Section { get; }
 - Name: `ValidateOnStart`
 - Modifiers: `get; set`
 - Returns: `bool`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-103-merge.Sha.343f80d2caee4ca4f155cbb5ac44e0ce86024bfd/src/Optionary/OptionaryAttribute.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-103-merge.Sha.3d0fcdce0fc7855e76d4ed59750882bf7073e643/src/Optionary/OptionaryAttribute.cs)
 
 Whether to validate the options when the host starts. The default is `false`.
 
