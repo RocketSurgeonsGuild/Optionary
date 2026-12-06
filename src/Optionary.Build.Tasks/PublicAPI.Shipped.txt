@@ -1,1 +1,49 @@
 #nullable enable
+Optionary.Build.Tasks.MergeConfigurationSchema
+Optionary.Build.Tasks.MergeConfigurationSchema.FragmentCount.get -> int
+Optionary.Build.Tasks.MergeConfigurationSchema.FragmentCount.set -> void
+Optionary.Build.Tasks.MergeConfigurationSchema.IncludeSchemaStore.get -> bool
+Optionary.Build.Tasks.MergeConfigurationSchema.IncludeSchemaStore.set -> void
+Optionary.Build.Tasks.MergeConfigurationSchema.MergeConfigurationSchema() -> void
+Optionary.Build.Tasks.MergeConfigurationSchema.OutputFile.get -> string!
+Optionary.Build.Tasks.MergeConfigurationSchema.OutputFile.set -> void
+Optionary.Build.Tasks.MergeConfigurationSchema.ProjectAssemblies.get -> Microsoft.Build.Framework.ITaskItem![]!
+Optionary.Build.Tasks.MergeConfigurationSchema.ProjectAssemblies.set -> void
+Optionary.Build.Tasks.MergeConfigurationSchema.References.get -> Microsoft.Build.Framework.ITaskItem![]!
+Optionary.Build.Tasks.MergeConfigurationSchema.References.set -> void
+Optionary.Build.Tasks.MergeConfigurationSchema.Strict.get -> bool
+Optionary.Build.Tasks.MergeConfigurationSchema.Strict.set -> void
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.AssemblyMetadata.get -> Microsoft.Build.Framework.ITaskItem![]!
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.AssemblyMetadata.set -> void
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.Files.get -> Microsoft.Build.Framework.ITaskItem![]!
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.Files.set -> void
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.Fragments.get -> Microsoft.Build.Framework.ITaskItem![]!
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.Fragments.set -> void
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.ProjectDirectory.get -> string!
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.ProjectDirectory.set -> void
+Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.ReadConfigurationSchemaFragmentItems() -> void
+Optionary.Build.Tasks.ScaffoldEditorSettings
+Optionary.Build.Tasks.ScaffoldEditorSettings.ProjectDirectory.get -> string!
+Optionary.Build.Tasks.ScaffoldEditorSettings.ProjectDirectory.set -> void
+Optionary.Build.Tasks.ScaffoldEditorSettings.ScaffoldEditorSettings() -> void
+Optionary.Build.Tasks.ScaffoldEditorSettings.SchemaFile.get -> string!
+Optionary.Build.Tasks.ScaffoldEditorSettings.SchemaFile.set -> void
+Optionary.Build.Tasks.ScaffoldEditorSettings.SettingsDirectory.get -> string!
+Optionary.Build.Tasks.ScaffoldEditorSettings.SettingsDirectory.set -> void
+Optionary.Build.Tasks.ScaffoldEditorSettings.SettingsFile.get -> string!
+Optionary.Build.Tasks.ScaffoldEditorSettings.SettingsFile.set -> void
+Optionary.Build.Tasks.ScaffoldEditorSettings.Updated.get -> bool
+Optionary.Build.Tasks.ScaffoldEditorSettings.Updated.set -> void
+Optionary.Build.Tasks.WriteConfigurationSchemaSegment
+Optionary.Build.Tasks.WriteConfigurationSchemaSegment.Assemblies.get -> Microsoft.Build.Framework.ITaskItem![]!
+Optionary.Build.Tasks.WriteConfigurationSchemaSegment.Assemblies.set -> void
+Optionary.Build.Tasks.WriteConfigurationSchemaSegment.FragmentCount.get -> int
+Optionary.Build.Tasks.WriteConfigurationSchemaSegment.FragmentCount.set -> void
+Optionary.Build.Tasks.WriteConfigurationSchemaSegment.OutputFile.get -> string!
+Optionary.Build.Tasks.WriteConfigurationSchemaSegment.OutputFile.set -> void
+Optionary.Build.Tasks.WriteConfigurationSchemaSegment.WriteConfigurationSchemaSegment() -> void
+override Optionary.Build.Tasks.MergeConfigurationSchema.Execute() -> bool
+override Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.Execute() -> bool
+override Optionary.Build.Tasks.ScaffoldEditorSettings.Execute() -> bool
+override Optionary.Build.Tasks.WriteConfigurationSchemaSegment.Execute() -> bool

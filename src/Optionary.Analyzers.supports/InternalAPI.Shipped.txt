@@ -1,1 +1,1003 @@
 #nullable enable
+abstract Optionary.Analyzers.Binding.MemberSpec.<Clone>$() -> Optionary.Analyzers.Binding.MemberSpec!
+abstract Optionary.Analyzers.Binding.MemberSpec.CanGet.get -> bool
+abstract Optionary.Analyzers.Binding.MemberSpec.CanSet.get -> bool
+abstract Optionary.Analyzers.Binding.TypeSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+const Optionary.Analyzers.ConfigurationHelpers.GeneratedCodeTool = "Optionary" -> string!
+const Optionary.Analyzers.ConfigurationHelpers.OptionaryName = "Optionary" -> string!
+const Optionary.Analyzers.ConfigurationOptionsEmitter.ClassName = "OptionaryConfigurationOptions" -> string!
+const Optionary.Analyzers.ConfigurationOptionsEmitter.MethodName = "AddOptionaryConfigurationOptions" -> string!
+const Optionary.Analyzers.ConfigurationSchemaPipeline.AttributeAssemblyName = "Optionary" -> string!
+const Optionary.Analyzers.ConfigurationSchemaPipeline.AttributeMetadataName = "Optionary.OptionaryAttribute" -> string!
+const Optionary.Analyzers.ConfigurationSchemaPipeline.GenericAttributeMetadataName = "Optionary.OptionaryAttribute`1" -> string!
+const Optionary.Analyzers.ConfigurationSchemaPipeline.MetadataPrefix = "Optionary.Schema.v1:" -> string!
+const Optionary.Analyzers.ZeroAllocOptionsValidation.AccessibilityProperty = "ZeroAllocGeneratedAccessibility" -> string!
+const Optionary.Analyzers.ZeroAllocOptionsValidation.EnableProperty = "OptionaryZeroAllocValidation" -> string!
+JetBrains.Annotations.AspAttributeRoutingAttribute
+JetBrains.Annotations.AspAttributeRoutingAttribute.AspAttributeRoutingAttribute() -> void
+JetBrains.Annotations.AspChildControlTypeAttribute
+JetBrains.Annotations.AspDataFieldAttribute
+JetBrains.Annotations.AspDataFieldAttribute.AspDataFieldAttribute() -> void
+JetBrains.Annotations.AspDataFieldsAttribute
+JetBrains.Annotations.AspDataFieldsAttribute.AspDataFieldsAttribute() -> void
+JetBrains.Annotations.AspDefaultRouteValuesAttribute
+JetBrains.Annotations.AspDefaultRouteValuesAttribute.AspDefaultRouteValuesAttribute() -> void
+JetBrains.Annotations.AspMethodPropertyAttribute
+JetBrains.Annotations.AspMethodPropertyAttribute.AspMethodPropertyAttribute() -> void
+JetBrains.Annotations.AspMinimalApiDeclarationAttribute
+JetBrains.Annotations.AspMinimalApiDeclarationAttribute.AspMinimalApiDeclarationAttribute() -> void
+JetBrains.Annotations.AspMinimalApiGroupAttribute
+JetBrains.Annotations.AspMinimalApiGroupAttribute.AspMinimalApiGroupAttribute() -> void
+JetBrains.Annotations.AspMinimalApiHandlerAttribute
+JetBrains.Annotations.AspMinimalApiHandlerAttribute.AspMinimalApiHandlerAttribute() -> void
+JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute
+JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.AspMinimalApiImplicitEndpointDeclarationAttribute() -> void
+JetBrains.Annotations.AspMvcActionAttribute
+JetBrains.Annotations.AspMvcActionAttribute.AspMvcActionAttribute() -> void
+JetBrains.Annotations.AspMvcActionSelectorAttribute
+JetBrains.Annotations.AspMvcActionSelectorAttribute.AspMvcActionSelectorAttribute() -> void
+JetBrains.Annotations.AspMvcAreaAttribute
+JetBrains.Annotations.AspMvcAreaAttribute.AspMvcAreaAttribute() -> void
+JetBrains.Annotations.AspMvcAreaMasterLocationFormatAttribute
+JetBrains.Annotations.AspMvcAreaPartialViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcAreaViewComponentViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcAreaViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcControllerAttribute
+JetBrains.Annotations.AspMvcControllerAttribute.AspMvcControllerAttribute() -> void
+JetBrains.Annotations.AspMvcDisplayTemplateAttribute
+JetBrains.Annotations.AspMvcDisplayTemplateAttribute.AspMvcDisplayTemplateAttribute() -> void
+JetBrains.Annotations.AspMvcEditorTemplateAttribute
+JetBrains.Annotations.AspMvcEditorTemplateAttribute.AspMvcEditorTemplateAttribute() -> void
+JetBrains.Annotations.AspMvcMasterAttribute
+JetBrains.Annotations.AspMvcMasterAttribute.AspMvcMasterAttribute() -> void
+JetBrains.Annotations.AspMvcMasterLocationFormatAttribute
+JetBrains.Annotations.AspMvcModelTypeAttribute
+JetBrains.Annotations.AspMvcModelTypeAttribute.AspMvcModelTypeAttribute() -> void
+JetBrains.Annotations.AspMvcPartialViewAttribute
+JetBrains.Annotations.AspMvcPartialViewAttribute.AspMvcPartialViewAttribute() -> void
+JetBrains.Annotations.AspMvcPartialViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcSuppressViewErrorAttribute
+JetBrains.Annotations.AspMvcSuppressViewErrorAttribute.AspMvcSuppressViewErrorAttribute() -> void
+JetBrains.Annotations.AspMvcTemplateAttribute
+JetBrains.Annotations.AspMvcTemplateAttribute.AspMvcTemplateAttribute() -> void
+JetBrains.Annotations.AspMvcViewAttribute
+JetBrains.Annotations.AspMvcViewAttribute.AspMvcViewAttribute() -> void
+JetBrains.Annotations.AspMvcViewComponentAttribute
+JetBrains.Annotations.AspMvcViewComponentAttribute.AspMvcViewComponentAttribute() -> void
+JetBrains.Annotations.AspMvcViewComponentViewAttribute
+JetBrains.Annotations.AspMvcViewComponentViewAttribute.AspMvcViewComponentViewAttribute() -> void
+JetBrains.Annotations.AspMvcViewComponentViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcViewLocationFormatAttribute
+JetBrains.Annotations.AspRequiredAttributeAttribute
+JetBrains.Annotations.AspRouteConventionAttribute
+JetBrains.Annotations.AspRouteConventionAttribute.AspRouteConventionAttribute() -> void
+JetBrains.Annotations.AspRouteOrderAttribute
+JetBrains.Annotations.AspRouteOrderAttribute.AspRouteOrderAttribute() -> void
+JetBrains.Annotations.AspRouteValuesConstraintsAttribute
+JetBrains.Annotations.AspRouteValuesConstraintsAttribute.AspRouteValuesConstraintsAttribute() -> void
+JetBrains.Annotations.AspRouteVerbsAttribute
+JetBrains.Annotations.AspRouteVerbsAttribute.AspRouteVerbsAttribute() -> void
+JetBrains.Annotations.AspTypePropertyAttribute
+JetBrains.Annotations.AspTypePropertyAttribute.AspTypePropertyAttribute(bool createConstructorReferences) -> void
+JetBrains.Annotations.AspTypePropertyAttribute.CreateConstructorReferences.get -> bool
+JetBrains.Annotations.AssertionConditionAttribute
+JetBrains.Annotations.AssertionConditionAttribute.AssertionConditionAttribute(JetBrains.Annotations.AssertionConditionType conditionType) -> void
+JetBrains.Annotations.AssertionConditionAttribute.ConditionType.get -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType.IS_FALSE = 1 -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType.IS_NOT_NULL = 3 -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType.IS_NULL = 2 -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType.IS_TRUE = 0 -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionMethodAttribute
+JetBrains.Annotations.AssertionMethodAttribute.AssertionMethodAttribute() -> void
+JetBrains.Annotations.BaseTypeRequiredAttribute
+JetBrains.Annotations.CanBeNullAttribute
+JetBrains.Annotations.CanBeNullAttribute.CanBeNullAttribute() -> void
+JetBrains.Annotations.CannotApplyEqualityOperatorAttribute
+JetBrains.Annotations.CannotApplyEqualityOperatorAttribute.CannotApplyEqualityOperatorAttribute() -> void
+JetBrains.Annotations.CodeTemplateAttribute
+JetBrains.Annotations.CodeTemplateAttribute.FormatAfterReplace.get -> bool
+JetBrains.Annotations.CodeTemplateAttribute.FormatAfterReplace.set -> void
+JetBrains.Annotations.CodeTemplateAttribute.MatchSimilarConstructs.get -> bool
+JetBrains.Annotations.CodeTemplateAttribute.MatchSimilarConstructs.set -> void
+JetBrains.Annotations.CodeTemplateAttribute.ShortenReferences.get -> bool
+JetBrains.Annotations.CodeTemplateAttribute.ShortenReferences.set -> void
+JetBrains.Annotations.CollectionAccessAttribute
+JetBrains.Annotations.CollectionAccessAttribute.CollectionAccessAttribute(JetBrains.Annotations.CollectionAccessType collectionAccessType) -> void
+JetBrains.Annotations.CollectionAccessAttribute.CollectionAccessType.get -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType.ModifyExistingContent = 2 -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType.None = 0 -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType.Read = 1 -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType.UpdatedContent = 6 -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.ContractAnnotationAttribute
+JetBrains.Annotations.ContractAnnotationAttribute.ForceFullStates.get -> bool
+JetBrains.Annotations.CqrsCommandAttribute
+JetBrains.Annotations.CqrsCommandAttribute.CqrsCommandAttribute() -> void
+JetBrains.Annotations.CqrsCommandHandlerAttribute
+JetBrains.Annotations.CqrsCommandHandlerAttribute.CqrsCommandHandlerAttribute() -> void
+JetBrains.Annotations.CqrsExcludeFromAnalysisAttribute
+JetBrains.Annotations.CqrsExcludeFromAnalysisAttribute.CqrsExcludeFromAnalysisAttribute() -> void
+JetBrains.Annotations.CqrsQueryAttribute
+JetBrains.Annotations.CqrsQueryAttribute.CqrsQueryAttribute() -> void
+JetBrains.Annotations.CqrsQueryHandlerAttribute
+JetBrains.Annotations.CqrsQueryHandlerAttribute.CqrsQueryHandlerAttribute() -> void
+JetBrains.Annotations.DebuggerGlobalWatchAttribute
+JetBrains.Annotations.DebuggerGlobalWatchAttribute.DebuggerGlobalWatchAttribute() -> void
+JetBrains.Annotations.DefaultEqualityUsageAttribute
+JetBrains.Annotations.DefaultEqualityUsageAttribute.DefaultEqualityUsageAttribute() -> void
+JetBrains.Annotations.HandlesResourceDisposalAttribute
+JetBrains.Annotations.HandlesResourceDisposalAttribute.HandlesResourceDisposalAttribute() -> void
+JetBrains.Annotations.HtmlAttributeValueAttribute
+JetBrains.Annotations.HtmlElementAttributesAttribute
+JetBrains.Annotations.HtmlElementAttributesAttribute.HtmlElementAttributesAttribute() -> void
+JetBrains.Annotations.IgnoreSpellingAndGrammarErrorsAttribute
+JetBrains.Annotations.IgnoreSpellingAndGrammarErrorsAttribute.IgnoreSpellingAndGrammarErrorsAttribute() -> void
+JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.Access = 1 -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.Assign = 2 -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.Default = JetBrains.Annotations.ImplicitUseKindFlags.Access | JetBrains.Annotations.ImplicitUseKindFlags.Assign | JetBrains.Annotations.ImplicitUseKindFlags.InstantiatedWithFixedConstructorSignature -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.InstantiatedNoFixedConstructorSignature = 8 -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.InstantiatedWithFixedConstructorSignature = 4 -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.Default = 1 -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.Itself = 1 -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.Members = 2 -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.WithInheritors = 4 -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.WithMembers = JetBrains.Annotations.ImplicitUseTargetFlags.Default | JetBrains.Annotations.ImplicitUseTargetFlags.Members -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.CSS = 0 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.HTML = 1 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.JAVASCRIPT = 2 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.JSON = 3 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.XML = 4 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InstantHandleAttribute
+JetBrains.Annotations.InstantHandleAttribute.InstantHandleAttribute() -> void
+JetBrains.Annotations.InstantHandleAttribute.RequireAwait.get -> bool
+JetBrains.Annotations.InstantHandleAttribute.RequireAwait.set -> void
+JetBrains.Annotations.InvokerParameterNameAttribute
+JetBrains.Annotations.InvokerParameterNameAttribute.InvokerParameterNameAttribute() -> void
+JetBrains.Annotations.ItemCanBeNullAttribute
+JetBrains.Annotations.ItemCanBeNullAttribute.ItemCanBeNullAttribute() -> void
+JetBrains.Annotations.ItemNotNullAttribute
+JetBrains.Annotations.ItemNotNullAttribute.ItemNotNullAttribute() -> void
+JetBrains.Annotations.LanguageInjectionAttribute
+JetBrains.Annotations.LanguageInjectionAttribute.InjectedLanguage.get -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.LanguageInjectionAttribute.LanguageInjectionAttribute(JetBrains.Annotations.InjectedLanguage injectedLanguage) -> void
+JetBrains.Annotations.LinqTunnelAttribute
+JetBrains.Annotations.LinqTunnelAttribute.LinqTunnelAttribute() -> void
+JetBrains.Annotations.LocalizationRequiredAttribute
+JetBrains.Annotations.LocalizationRequiredAttribute.LocalizationRequiredAttribute() -> void
+JetBrains.Annotations.LocalizationRequiredAttribute.LocalizationRequiredAttribute(bool required) -> void
+JetBrains.Annotations.LocalizationRequiredAttribute.Required.get -> bool
+JetBrains.Annotations.MacroAttribute
+JetBrains.Annotations.MacroAttribute.Editable.get -> int
+JetBrains.Annotations.MacroAttribute.Editable.set -> void
+JetBrains.Annotations.MacroAttribute.MacroAttribute() -> void
+JetBrains.Annotations.MeansImplicitUseAttribute
+JetBrains.Annotations.MeansImplicitUseAttribute.MeansImplicitUseAttribute() -> void
+JetBrains.Annotations.MeansImplicitUseAttribute.MeansImplicitUseAttribute(JetBrains.Annotations.ImplicitUseKindFlags useKindFlags) -> void
+JetBrains.Annotations.MeansImplicitUseAttribute.MeansImplicitUseAttribute(JetBrains.Annotations.ImplicitUseKindFlags useKindFlags, JetBrains.Annotations.ImplicitUseTargetFlags targetFlags) -> void
+JetBrains.Annotations.MeansImplicitUseAttribute.MeansImplicitUseAttribute(JetBrains.Annotations.ImplicitUseTargetFlags targetFlags) -> void
+JetBrains.Annotations.MeansImplicitUseAttribute.TargetFlags.get -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.MeansImplicitUseAttribute.UseKindFlags.get -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.MeansTestSubjectAttribute
+JetBrains.Annotations.MeansTestSubjectAttribute.MeansTestSubjectAttribute() -> void
+JetBrains.Annotations.MustDisposeResourceAttribute
+JetBrains.Annotations.MustDisposeResourceAttribute.MustDisposeResourceAttribute() -> void
+JetBrains.Annotations.MustDisposeResourceAttribute.MustDisposeResourceAttribute(bool value) -> void
+JetBrains.Annotations.MustDisposeResourceAttribute.Value.get -> bool
+JetBrains.Annotations.MustUseReturnValueAttribute
+JetBrains.Annotations.MustUseReturnValueAttribute.IsFluentBuilderMethod.get -> bool
+JetBrains.Annotations.MustUseReturnValueAttribute.IsFluentBuilderMethod.set -> void
+JetBrains.Annotations.MustUseReturnValueAttribute.MustUseReturnValueAttribute() -> void
+JetBrains.Annotations.NoEnumerationAttribute
+JetBrains.Annotations.NoEnumerationAttribute.NoEnumerationAttribute() -> void
+JetBrains.Annotations.NonNegativeValueAttribute
+JetBrains.Annotations.NonNegativeValueAttribute.NonNegativeValueAttribute() -> void
+JetBrains.Annotations.NoReorderAttribute
+JetBrains.Annotations.NoReorderAttribute.NoReorderAttribute() -> void
+JetBrains.Annotations.NotifyPropertyChangedInvocatorAttribute
+JetBrains.Annotations.NotifyPropertyChangedInvocatorAttribute.NotifyPropertyChangedInvocatorAttribute() -> void
+JetBrains.Annotations.NotNullAttribute
+JetBrains.Annotations.NotNullAttribute.NotNullAttribute() -> void
+JetBrains.Annotations.PathReferenceAttribute
+JetBrains.Annotations.PathReferenceAttribute.PathReferenceAttribute() -> void
+JetBrains.Annotations.ProvidesContextAttribute
+JetBrains.Annotations.ProvidesContextAttribute.ProvidesContextAttribute() -> void
+JetBrains.Annotations.PublicAPIAttribute
+JetBrains.Annotations.PublicAPIAttribute.PublicAPIAttribute() -> void
+JetBrains.Annotations.PureAttribute
+JetBrains.Annotations.PureAttribute.PureAttribute() -> void
+JetBrains.Annotations.RazorDirectiveAttribute
+JetBrains.Annotations.RazorHelperCommonAttribute
+JetBrains.Annotations.RazorHelperCommonAttribute.RazorHelperCommonAttribute() -> void
+JetBrains.Annotations.RazorImportNamespaceAttribute
+JetBrains.Annotations.RazorInjectionAttribute
+JetBrains.Annotations.RazorLayoutAttribute
+JetBrains.Annotations.RazorLayoutAttribute.RazorLayoutAttribute() -> void
+JetBrains.Annotations.RazorPageBaseTypeAttribute
+JetBrains.Annotations.RazorSectionAttribute
+JetBrains.Annotations.RazorSectionAttribute.RazorSectionAttribute() -> void
+JetBrains.Annotations.RazorWriteLiteralMethodAttribute
+JetBrains.Annotations.RazorWriteLiteralMethodAttribute.RazorWriteLiteralMethodAttribute() -> void
+JetBrains.Annotations.RazorWriteMethodAttribute
+JetBrains.Annotations.RazorWriteMethodAttribute.RazorWriteMethodAttribute() -> void
+JetBrains.Annotations.RazorWriteMethodParameterAttribute
+JetBrains.Annotations.RazorWriteMethodParameterAttribute.RazorWriteMethodParameterAttribute() -> void
+JetBrains.Annotations.RegexPatternAttribute
+JetBrains.Annotations.RegexPatternAttribute.RegexPatternAttribute() -> void
+JetBrains.Annotations.RequireStaticDelegateAttribute
+JetBrains.Annotations.RequireStaticDelegateAttribute.IsError.get -> bool
+JetBrains.Annotations.RequireStaticDelegateAttribute.IsError.set -> void
+JetBrains.Annotations.RequireStaticDelegateAttribute.RequireStaticDelegateAttribute() -> void
+JetBrains.Annotations.RouteParameterConstraintAttribute
+JetBrains.Annotations.RouteTemplateAttribute
+JetBrains.Annotations.RouteTemplateAttribute.RouteTemplateAttribute() -> void
+JetBrains.Annotations.SourceTemplateAttribute
+JetBrains.Annotations.SourceTemplateAttribute.SourceTemplateAttribute() -> void
+JetBrains.Annotations.SourceTemplateAttribute.Target.get -> JetBrains.Annotations.SourceTemplateTargetExpression
+JetBrains.Annotations.SourceTemplateAttribute.Target.set -> void
+JetBrains.Annotations.SourceTemplateTargetExpression
+JetBrains.Annotations.SourceTemplateTargetExpression.Inner = 0 -> JetBrains.Annotations.SourceTemplateTargetExpression
+JetBrains.Annotations.SourceTemplateTargetExpression.Outer = 1 -> JetBrains.Annotations.SourceTemplateTargetExpression
+JetBrains.Annotations.StringFormatMethodAttribute
+JetBrains.Annotations.StructuredMessageTemplateAttribute
+JetBrains.Annotations.StructuredMessageTemplateAttribute.StructuredMessageTemplateAttribute() -> void
+JetBrains.Annotations.TerminatesProgramAttribute
+JetBrains.Annotations.TerminatesProgramAttribute.TerminatesProgramAttribute() -> void
+JetBrains.Annotations.TestSubjectAttribute
+JetBrains.Annotations.UriStringAttribute
+JetBrains.Annotations.UriStringAttribute.UriStringAttribute() -> void
+JetBrains.Annotations.UsedImplicitlyAttribute
+JetBrains.Annotations.UsedImplicitlyAttribute.TargetFlags.get -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.UsedImplicitlyAttribute.UsedImplicitlyAttribute() -> void
+JetBrains.Annotations.UsedImplicitlyAttribute.UsedImplicitlyAttribute(JetBrains.Annotations.ImplicitUseKindFlags useKindFlags) -> void
+JetBrains.Annotations.UsedImplicitlyAttribute.UsedImplicitlyAttribute(JetBrains.Annotations.ImplicitUseKindFlags useKindFlags, JetBrains.Annotations.ImplicitUseTargetFlags targetFlags) -> void
+JetBrains.Annotations.UsedImplicitlyAttribute.UsedImplicitlyAttribute(JetBrains.Annotations.ImplicitUseTargetFlags targetFlags) -> void
+JetBrains.Annotations.UsedImplicitlyAttribute.UseKindFlags.get -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ValueProviderAttribute
+JetBrains.Annotations.ValueRangeAttribute
+JetBrains.Annotations.ValueRangeAttribute.ValueRangeAttribute(long from, long to) -> void
+JetBrains.Annotations.ValueRangeAttribute.ValueRangeAttribute(long value) -> void
+JetBrains.Annotations.ValueRangeAttribute.ValueRangeAttribute(ulong from, ulong to) -> void
+JetBrains.Annotations.ValueRangeAttribute.ValueRangeAttribute(ulong value) -> void
+JetBrains.Annotations.XamlItemBindingOfItemsControlAttribute
+JetBrains.Annotations.XamlItemBindingOfItemsControlAttribute.XamlItemBindingOfItemsControlAttribute() -> void
+JetBrains.Annotations.XamlItemsControlAttribute
+JetBrains.Annotations.XamlItemsControlAttribute.XamlItemsControlAttribute() -> void
+JetBrains.Annotations.XamlItemStyleOfItemsControlAttribute
+JetBrains.Annotations.XamlItemStyleOfItemsControlAttribute.XamlItemStyleOfItemsControlAttribute() -> void
+JetBrains.Annotations.XamlOneWayBindingModeByDefaultAttribute
+JetBrains.Annotations.XamlOneWayBindingModeByDefaultAttribute.XamlOneWayBindingModeByDefaultAttribute() -> void
+JetBrains.Annotations.XamlTwoWayBindingModeByDefaultAttribute
+JetBrains.Annotations.XamlTwoWayBindingModeByDefaultAttribute.XamlTwoWayBindingModeByDefaultAttribute() -> void
+Microsoft.CodeAnalysis.EmbeddedAttribute
+Microsoft.CodeAnalysis.EmbeddedAttribute.EmbeddedAttribute() -> void
+Optionary.Analyzers.AssemblyInfo
+Optionary.Analyzers.AssemblyInfo.AssemblyInfo() -> void
+Optionary.Analyzers.AssemblyInfo.Attributes
+Optionary.Analyzers.AssemblyInfo.Git
+Optionary.Analyzers.AssemblyInfo.Project
+Optionary.Analyzers.AssemblyInfo.Strings
+Optionary.Analyzers.Binding.ArraySpec
+Optionary.Analyzers.Binding.ArraySpec.ArraySpec(Microsoft.CodeAnalysis.ITypeSymbol! type, Optionary.Analyzers.Binding.TypeRef! elementTypeRef) -> void
+Optionary.Analyzers.Binding.ArraySpec.Equals(Optionary.Analyzers.Binding.ArraySpec? other) -> bool
+Optionary.Analyzers.Binding.BinderVersion
+Optionary.Analyzers.Binding.BinderVersion.V10 = 10 -> Optionary.Analyzers.Binding.BinderVersion
+Optionary.Analyzers.Binding.BinderVersion.V11 = 11 -> Optionary.Analyzers.Binding.BinderVersion
+Optionary.Analyzers.Binding.BindingEmitter
+Optionary.Analyzers.Binding.BindingMethods
+Optionary.Analyzers.Binding.BindingMethods.AsConfigWithChildren.get -> bool
+Optionary.Analyzers.Binding.BindingMethods.BindCore.get -> System.Collections.Generic.HashSet<Optionary.Analyzers.Binding.ComplexTypeSpec!>!
+Optionary.Analyzers.Binding.BindingMethods.BindingMethods(Optionary.Analyzers.Binding.BindingTypeIndex! index) -> void
+Optionary.Analyzers.Binding.BindingMethods.Initialize.get -> System.Collections.Generic.HashSet<Optionary.Analyzers.Binding.ObjectSpec!>!
+Optionary.Analyzers.Binding.BindingMethods.ParseEnum.get -> bool
+Optionary.Analyzers.Binding.BindingMethods.ParsePrimitive.get -> System.Collections.Generic.HashSet<Optionary.Analyzers.Binding.ParsableFromStringSpec!>!
+Optionary.Analyzers.Binding.BindingMethods.RegisterRoot(Optionary.Analyzers.Binding.TypeRef! root) -> bool
+Optionary.Analyzers.Binding.BindingMethods.UsesLinq.get -> bool
+Optionary.Analyzers.Binding.BindingParser
+Optionary.Analyzers.Binding.BindingParser.BindingParser(Microsoft.CodeAnalysis.Compilation! compilation, Optionary.Analyzers.Binding.BinderVersion version, Optionary.Analyzers.KeyStyle keyStyle = Optionary.Analyzers.KeyStyle.Undefined) -> void
+Optionary.Analyzers.Binding.BindingParser.Parse(Microsoft.CodeAnalysis.ITypeSymbol! root, System.Threading.CancellationToken cancellationToken) -> Optionary.Analyzers.EquatableArray<Optionary.Analyzers.Binding.TypeSpec!>
+Optionary.Analyzers.Binding.BindingSyntax
+Optionary.Analyzers.Binding.BindingTypeIndex
+Optionary.Analyzers.Binding.BindingTypeIndex.BindingTypeIndex(System.Collections.Generic.IEnumerable<Optionary.Analyzers.Binding.TypeSpec!>! specs) -> void
+Optionary.Analyzers.Binding.BindingTypeIndex.CanBindTo(Optionary.Analyzers.Binding.TypeRef! typeRef) -> bool
+Optionary.Analyzers.Binding.BindingTypeIndex.CanInstantiate(Optionary.Analyzers.Binding.ComplexTypeSpec! spec) -> bool
+Optionary.Analyzers.Binding.BindingTypeIndex.GetEffectiveTypeSpec(Optionary.Analyzers.Binding.TypeRef! typeRef) -> Optionary.Analyzers.Binding.TypeSpec!
+Optionary.Analyzers.Binding.BindingTypeIndex.GetEffectiveTypeSpec(Optionary.Analyzers.Binding.TypeSpec! spec) -> Optionary.Analyzers.Binding.TypeSpec!
+Optionary.Analyzers.Binding.BindingTypeIndex.GetTypeSpec(Optionary.Analyzers.Binding.TypeRef! typeRef) -> Optionary.Analyzers.Binding.TypeSpec!
+Optionary.Analyzers.Binding.BindingTypeIndex.HasBindableMembers(Optionary.Analyzers.Binding.ComplexTypeSpec! spec) -> bool
+Optionary.Analyzers.Binding.BindingTypeIndex.KeyIsSupported(Optionary.Analyzers.Binding.DictionarySpec! spec) -> bool
+Optionary.Analyzers.Binding.BindingTypeIndex.ShouldBindTo(Optionary.Analyzers.Binding.PropertySpec! property) -> bool
+Optionary.Analyzers.Binding.BindingTypeIndex.Specs.get -> System.Collections.Generic.IEnumerable<Optionary.Analyzers.Binding.TypeSpec!>!
+Optionary.Analyzers.Binding.BindingTypeIndex.TryGetTypeSpec(Optionary.Analyzers.Binding.TypeRef! typeRef, out Optionary.Analyzers.Binding.TypeSpec! spec) -> bool
+Optionary.Analyzers.Binding.CollectionInstantiationConcreteType
+Optionary.Analyzers.Binding.CollectionInstantiationConcreteType.Dictionary = 1 -> Optionary.Analyzers.Binding.CollectionInstantiationConcreteType
+Optionary.Analyzers.Binding.CollectionInstantiationConcreteType.HashSet = 3 -> Optionary.Analyzers.Binding.CollectionInstantiationConcreteType
+Optionary.Analyzers.Binding.CollectionInstantiationConcreteType.List = 2 -> Optionary.Analyzers.Binding.CollectionInstantiationConcreteType
+Optionary.Analyzers.Binding.CollectionInstantiationConcreteType.Self = 0 -> Optionary.Analyzers.Binding.CollectionInstantiationConcreteType
+Optionary.Analyzers.Binding.CollectionInstantiationStrategy
+Optionary.Analyzers.Binding.CollectionInstantiationStrategy.CopyConstructor = 2 -> Optionary.Analyzers.Binding.CollectionInstantiationStrategy
+Optionary.Analyzers.Binding.CollectionInstantiationStrategy.LinqToDictionary = 3 -> Optionary.Analyzers.Binding.CollectionInstantiationStrategy
+Optionary.Analyzers.Binding.CollectionInstantiationStrategy.NotApplicable = 0 -> Optionary.Analyzers.Binding.CollectionInstantiationStrategy
+Optionary.Analyzers.Binding.CollectionInstantiationStrategy.ParameterlessConstructor = 1 -> Optionary.Analyzers.Binding.CollectionInstantiationStrategy
+Optionary.Analyzers.Binding.CollectionPopulationCastType
+Optionary.Analyzers.Binding.CollectionPopulationCastType.ICollection = 2 -> Optionary.Analyzers.Binding.CollectionPopulationCastType
+Optionary.Analyzers.Binding.CollectionPopulationCastType.IDictionary = 1 -> Optionary.Analyzers.Binding.CollectionPopulationCastType
+Optionary.Analyzers.Binding.CollectionPopulationCastType.ISet = 3 -> Optionary.Analyzers.Binding.CollectionPopulationCastType
+Optionary.Analyzers.Binding.CollectionPopulationCastType.NotApplicable = 0 -> Optionary.Analyzers.Binding.CollectionPopulationCastType
+Optionary.Analyzers.Binding.CollectionSpec
+Optionary.Analyzers.Binding.CollectionSpec.CollectionSpec(Microsoft.CodeAnalysis.ITypeSymbol! type, Optionary.Analyzers.Binding.TypeRef! elementTypeRef) -> void
+Optionary.Analyzers.Binding.CollectionSpec.CollectionSpec(Optionary.Analyzers.Binding.CollectionSpec! original) -> void
+Optionary.Analyzers.Binding.CollectionSpec.ElementTypeRef.get -> Optionary.Analyzers.Binding.TypeRef!
+Optionary.Analyzers.Binding.CollectionWithCtorInitSpec
+Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.CollectionWithCtorInitSpec(Microsoft.CodeAnalysis.ITypeSymbol! type, Optionary.Analyzers.Binding.TypeRef! elementTypeRef, Optionary.Analyzers.Binding.CollectionInstantiationStrategy instantiationStrategy, Optionary.Analyzers.Binding.CollectionInstantiationConcreteType instantiationConcreteType, Optionary.Analyzers.Binding.CollectionPopulationCastType populationCastType, bool shouldTryCast) -> void
+Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.CollectionWithCtorInitSpec(Optionary.Analyzers.Binding.CollectionWithCtorInitSpec! original) -> void
+Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.InstantiationConcreteType.get -> Optionary.Analyzers.Binding.CollectionInstantiationConcreteType
+Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.InstantiationStrategy.get -> Optionary.Analyzers.Binding.CollectionInstantiationStrategy
+Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.PopulationCastType.get -> Optionary.Analyzers.Binding.CollectionPopulationCastType
+Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.ShouldTryCast.get -> bool
+Optionary.Analyzers.Binding.ComplexTypeSpec
+Optionary.Analyzers.Binding.ComplexTypeSpec.ComplexTypeSpec(Microsoft.CodeAnalysis.ITypeSymbol! type) -> void
+Optionary.Analyzers.Binding.ComplexTypeSpec.ComplexTypeSpec(Optionary.Analyzers.Binding.ComplexTypeSpec! original) -> void
+Optionary.Analyzers.Binding.ConfigurationSectionSpec
+Optionary.Analyzers.Binding.ConfigurationSectionSpec.ConfigurationSectionSpec(Microsoft.CodeAnalysis.ITypeSymbol! type) -> void
+Optionary.Analyzers.Binding.ConfigurationSectionSpec.Equals(Optionary.Analyzers.Binding.ConfigurationSectionSpec? other) -> bool
+Optionary.Analyzers.Binding.DictionarySpec
+Optionary.Analyzers.Binding.DictionarySpec.DictionarySpec(Microsoft.CodeAnalysis.INamedTypeSymbol! type, Optionary.Analyzers.Binding.TypeRef! keyTypeRef, Optionary.Analyzers.Binding.TypeRef! elementTypeRef, Optionary.Analyzers.Binding.CollectionInstantiationStrategy instantiationStrategy, Optionary.Analyzers.Binding.CollectionInstantiationConcreteType instantiationConcreteType, Optionary.Analyzers.Binding.CollectionPopulationCastType populationCastType, bool shouldTryCast) -> void
+Optionary.Analyzers.Binding.DictionarySpec.Equals(Optionary.Analyzers.Binding.DictionarySpec? other) -> bool
+Optionary.Analyzers.Binding.DictionarySpec.KeyTypeRef.get -> Optionary.Analyzers.Binding.TypeRef!
+Optionary.Analyzers.Binding.EnumerableSpec
+Optionary.Analyzers.Binding.EnumerableSpec.EnumerableSpec(Microsoft.CodeAnalysis.ITypeSymbol! type, Optionary.Analyzers.Binding.TypeRef! elementTypeRef, Optionary.Analyzers.Binding.CollectionInstantiationStrategy instantiationStrategy, Optionary.Analyzers.Binding.CollectionInstantiationConcreteType instantiationConcreteType, Optionary.Analyzers.Binding.CollectionPopulationCastType populationCastType, bool shouldTryCast) -> void
+Optionary.Analyzers.Binding.EnumerableSpec.Equals(Optionary.Analyzers.Binding.EnumerableSpec? other) -> bool
+Optionary.Analyzers.Binding.MemberSpec
+Optionary.Analyzers.Binding.MemberSpec.ConfigurationKeyName.get -> string!
+Optionary.Analyzers.Binding.MemberSpec.DefaultValueExpr.get -> string!
+Optionary.Analyzers.Binding.MemberSpec.DefaultValueExpr.init -> void
+Optionary.Analyzers.Binding.MemberSpec.MemberSpec(Microsoft.CodeAnalysis.ISymbol! member, Optionary.Analyzers.Binding.TypeRef! typeRef, string! configurationKeyName) -> void
+Optionary.Analyzers.Binding.MemberSpec.MemberSpec(Optionary.Analyzers.Binding.MemberSpec! original) -> void
+Optionary.Analyzers.Binding.MemberSpec.Name.get -> string!
+Optionary.Analyzers.Binding.MemberSpec.TypeRef.get -> Optionary.Analyzers.Binding.TypeRef!
+Optionary.Analyzers.Binding.NullableSpec
+Optionary.Analyzers.Binding.NullableSpec.Equals(Optionary.Analyzers.Binding.NullableSpec? other) -> bool
+Optionary.Analyzers.Binding.NullableSpec.NullableSpec(Microsoft.CodeAnalysis.ITypeSymbol! type, Optionary.Analyzers.Binding.TypeRef! underlyingTypeRef) -> void
+Optionary.Analyzers.Binding.ObjectInstantiationStrategy
+Optionary.Analyzers.Binding.ObjectInstantiationStrategy.None = 0 -> Optionary.Analyzers.Binding.ObjectInstantiationStrategy
+Optionary.Analyzers.Binding.ObjectInstantiationStrategy.ParameterizedConstructor = 2 -> Optionary.Analyzers.Binding.ObjectInstantiationStrategy
+Optionary.Analyzers.Binding.ObjectInstantiationStrategy.ParameterlessConstructor = 1 -> Optionary.Analyzers.Binding.ObjectInstantiationStrategy
+Optionary.Analyzers.Binding.ObjectSpec
+Optionary.Analyzers.Binding.ObjectSpec.ConstructorParameters.get -> Optionary.Analyzers.EquatableArray<Optionary.Analyzers.Binding.ParameterSpec!>
+Optionary.Analyzers.Binding.ObjectSpec.Equals(Optionary.Analyzers.Binding.ObjectSpec? other) -> bool
+Optionary.Analyzers.Binding.ObjectSpec.InitExceptionMessage.get -> string?
+Optionary.Analyzers.Binding.ObjectSpec.InitFailureReason.get -> string?
+Optionary.Analyzers.Binding.ObjectSpec.InitializerOnly.get -> bool
+Optionary.Analyzers.Binding.ObjectSpec.InstantiationStrategy.get -> Optionary.Analyzers.Binding.ObjectInstantiationStrategy
+Optionary.Analyzers.Binding.ObjectSpec.ObjectSpec(Microsoft.CodeAnalysis.INamedTypeSymbol! type, Optionary.Analyzers.Binding.ObjectInstantiationStrategy instantiationStrategy, Optionary.Analyzers.EquatableArray<Optionary.Analyzers.Binding.PropertySpec!> properties, Optionary.Analyzers.EquatableArray<Optionary.Analyzers.Binding.ParameterSpec!> constructorParameters, string? initExceptionMessage, string? initFailureReason, bool initializerOnly, Optionary.Analyzers.EquatableArray<string!> requiredMembers) -> void
+Optionary.Analyzers.Binding.ObjectSpec.Properties.get -> Optionary.Analyzers.EquatableArray<Optionary.Analyzers.Binding.PropertySpec!>
+Optionary.Analyzers.Binding.ObjectSpec.RequiredMembers.get -> Optionary.Analyzers.EquatableArray<string!>
+Optionary.Analyzers.Binding.ParameterSpec
+Optionary.Analyzers.Binding.ParameterSpec.Equals(Optionary.Analyzers.Binding.ParameterSpec? other) -> bool
+Optionary.Analyzers.Binding.ParameterSpec.ErrorOnFailedBinding.get -> bool
+Optionary.Analyzers.Binding.ParameterSpec.ParameterSpec(Microsoft.CodeAnalysis.IParameterSymbol! parameter, Optionary.Analyzers.Binding.TypeRef! typeRef, string! configurationKeyName) -> void
+Optionary.Analyzers.Binding.ParameterSpec.RefKind.get -> Microsoft.CodeAnalysis.RefKind
+Optionary.Analyzers.Binding.ParsableFromStringSpec
+Optionary.Analyzers.Binding.ParsableFromStringSpec.Equals(Optionary.Analyzers.Binding.ParsableFromStringSpec? other) -> bool
+Optionary.Analyzers.Binding.ParsableFromStringSpec.ParsableFromStringSpec(Microsoft.CodeAnalysis.ITypeSymbol! type, Optionary.Analyzers.Binding.StringParsableTypeKind kind) -> void
+Optionary.Analyzers.Binding.ParsableFromStringSpec.StringParsableTypeKind.get -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.PropertySpec
+Optionary.Analyzers.Binding.PropertySpec.Equals(Optionary.Analyzers.Binding.PropertySpec? other) -> bool
+Optionary.Analyzers.Binding.PropertySpec.IsIgnored.get -> bool
+Optionary.Analyzers.Binding.PropertySpec.IsRequired.get -> bool
+Optionary.Analyzers.Binding.PropertySpec.IsStatic.get -> bool
+Optionary.Analyzers.Binding.PropertySpec.MatchingCtorParam.get -> Optionary.Analyzers.Binding.ParameterSpec?
+Optionary.Analyzers.Binding.PropertySpec.MatchingCtorParam.set -> void
+Optionary.Analyzers.Binding.PropertySpec.PropertySpec(Microsoft.CodeAnalysis.IPropertySymbol! property, Optionary.Analyzers.Binding.TypeRef! typeRef, string! configurationKeyName, bool isIgnored) -> void
+Optionary.Analyzers.Binding.PropertySpec.SetOnInit.get -> bool
+Optionary.Analyzers.Binding.SimpleTypeSpec
+Optionary.Analyzers.Binding.SimpleTypeSpec.SimpleTypeSpec(Microsoft.CodeAnalysis.ITypeSymbol! type) -> void
+Optionary.Analyzers.Binding.SimpleTypeSpec.SimpleTypeSpec(Optionary.Analyzers.Binding.SimpleTypeSpec! original) -> void
+Optionary.Analyzers.Binding.SourceWriter
+Optionary.Analyzers.Binding.SourceWriter.Indentation.get -> int
+Optionary.Analyzers.Binding.SourceWriter.Indentation.set -> void
+Optionary.Analyzers.Binding.SourceWriter.SourceWriter() -> void
+Optionary.Analyzers.Binding.SourceWriter.WriteLine() -> void
+Optionary.Analyzers.Binding.SourceWriter.WriteLine(string! text) -> void
+Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.AssignFromSectionValue = 1 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.ByteArray = 3 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.CultureInfo = 8 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.Enum = 2 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.Float = 5 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.Integer = 4 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.None = 0 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.Parse = 6 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.ParseInvariant = 7 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.StringParsableTypeKind.Uri = 9 -> Optionary.Analyzers.Binding.StringParsableTypeKind
+Optionary.Analyzers.Binding.TypeRef
+Optionary.Analyzers.Binding.TypeRef.<Clone>$() -> Optionary.Analyzers.Binding.TypeRef!
+Optionary.Analyzers.Binding.TypeRef.CanBeNull.get -> bool
+Optionary.Analyzers.Binding.TypeRef.Deconstruct(out string! FullyQualifiedName, out bool IsValueType, out Microsoft.CodeAnalysis.SpecialType SpecialType) -> void
+Optionary.Analyzers.Binding.TypeRef.Equals(Optionary.Analyzers.Binding.TypeRef? other) -> bool
+Optionary.Analyzers.Binding.TypeRef.FullyQualifiedName.get -> string!
+Optionary.Analyzers.Binding.TypeRef.FullyQualifiedName.init -> void
+Optionary.Analyzers.Binding.TypeRef.IsValueType.get -> bool
+Optionary.Analyzers.Binding.TypeRef.IsValueType.init -> void
+Optionary.Analyzers.Binding.TypeRef.SpecialType.get -> Microsoft.CodeAnalysis.SpecialType
+Optionary.Analyzers.Binding.TypeRef.SpecialType.init -> void
+Optionary.Analyzers.Binding.TypeRef.TypeRef(string! FullyQualifiedName, bool IsValueType, Microsoft.CodeAnalysis.SpecialType SpecialType) -> void
+Optionary.Analyzers.Binding.TypeSpec
+Optionary.Analyzers.Binding.TypeSpec.DisplayString.get -> string!
+Optionary.Analyzers.Binding.TypeSpec.EffectiveTypeRef.get -> Optionary.Analyzers.Binding.TypeRef!
+Optionary.Analyzers.Binding.TypeSpec.EffectiveTypeRef.init -> void
+Optionary.Analyzers.Binding.TypeSpec.FullName.get -> string!
+Optionary.Analyzers.Binding.TypeSpec.IdentifierCompatibleSubstring.get -> string!
+Optionary.Analyzers.Binding.TypeSpec.IsExactIEnumerableOfT.get -> bool
+Optionary.Analyzers.Binding.TypeSpec.IsValueTuple.get -> bool
+Optionary.Analyzers.Binding.TypeSpec.IsValueType.get -> bool
+Optionary.Analyzers.Binding.TypeSpec.TypeRef.get -> Optionary.Analyzers.Binding.TypeRef!
+Optionary.Analyzers.Binding.TypeSpec.TypeSpec(Microsoft.CodeAnalysis.ITypeSymbol! type) -> void
+Optionary.Analyzers.Binding.TypeSpec.TypeSpec(Optionary.Analyzers.Binding.TypeSpec! original) -> void
+Optionary.Analyzers.Binding.UnsupportedTypeSpec
+Optionary.Analyzers.Binding.UnsupportedTypeSpec.Equals(Optionary.Analyzers.Binding.UnsupportedTypeSpec? other) -> bool
+Optionary.Analyzers.Binding.UnsupportedTypeSpec.UnsupportedTypeSpec(Microsoft.CodeAnalysis.ITypeSymbol! type) -> void
+Optionary.Analyzers.ConfigurationDeclaration
+Optionary.Analyzers.ConfigurationDeclaration.<Clone>$() -> Optionary.Analyzers.ConfigurationDeclaration!
+Optionary.Analyzers.ConfigurationDeclaration.ConfigurationDeclaration(Optionary.Analyzers.ConfigurationSection? Section, Optionary.Analyzers.EquatableArray<Optionary.Analyzers.DiagnosticInfo!> Diagnostics, Optionary.Analyzers.ConfigurationOptions? Options = null, string? TypeName = null, Optionary.Analyzers.LocationInfo? Location = null) -> void
+Optionary.Analyzers.ConfigurationDeclaration.Deconstruct(out Optionary.Analyzers.ConfigurationSection? Section, out Optionary.Analyzers.EquatableArray<Optionary.Analyzers.DiagnosticInfo!> Diagnostics, out Optionary.Analyzers.ConfigurationOptions? Options, out string? TypeName, out Optionary.Analyzers.LocationInfo? Location) -> void
+Optionary.Analyzers.ConfigurationDeclaration.Diagnostics.get -> Optionary.Analyzers.EquatableArray<Optionary.Analyzers.DiagnosticInfo!>
+Optionary.Analyzers.ConfigurationDeclaration.Diagnostics.init -> void
+Optionary.Analyzers.ConfigurationDeclaration.Equals(Optionary.Analyzers.ConfigurationDeclaration? other) -> bool
+Optionary.Analyzers.ConfigurationDeclaration.Location.get -> Optionary.Analyzers.LocationInfo?
+Optionary.Analyzers.ConfigurationDeclaration.Location.init -> void
+Optionary.Analyzers.ConfigurationDeclaration.Options.get -> Optionary.Analyzers.ConfigurationOptions?
+Optionary.Analyzers.ConfigurationDeclaration.Options.init -> void
+Optionary.Analyzers.ConfigurationDeclaration.Section.get -> Optionary.Analyzers.ConfigurationSection?
+Optionary.Analyzers.ConfigurationDeclaration.Section.init -> void
+Optionary.Analyzers.ConfigurationDeclaration.TypeName.get -> string?
+Optionary.Analyzers.ConfigurationDeclaration.TypeName.init -> void
+Optionary.Analyzers.ConfigurationDiagnostics
+Optionary.Analyzers.ConfigurationHelpers
+Optionary.Analyzers.ConfigurationOptions
+Optionary.Analyzers.ConfigurationOptions.<Clone>$() -> Optionary.Analyzers.ConfigurationOptions!
+Optionary.Analyzers.ConfigurationOptions.ConfigurationOptions(string! Path, bool ValidateOnStart, Optionary.Analyzers.Binding.TypeRef! Type, Optionary.Analyzers.Binding.BinderVersion Version, Optionary.Analyzers.EquatableArray<Optionary.Analyzers.Binding.TypeSpec!> Types, bool ValidateWithZeroAlloc = false) -> void
+Optionary.Analyzers.ConfigurationOptions.Deconstruct(out string! Path, out bool ValidateOnStart, out Optionary.Analyzers.Binding.TypeRef! Type, out Optionary.Analyzers.Binding.BinderVersion Version, out Optionary.Analyzers.EquatableArray<Optionary.Analyzers.Binding.TypeSpec!> Types, out bool ValidateWithZeroAlloc) -> void
+Optionary.Analyzers.ConfigurationOptions.Equals(Optionary.Analyzers.ConfigurationOptions? other) -> bool
+Optionary.Analyzers.ConfigurationOptions.Path.get -> string!
+Optionary.Analyzers.ConfigurationOptions.Path.init -> void
+Optionary.Analyzers.ConfigurationOptions.Type.get -> Optionary.Analyzers.Binding.TypeRef!
+Optionary.Analyzers.ConfigurationOptions.Type.init -> void
+Optionary.Analyzers.ConfigurationOptions.Types.get -> Optionary.Analyzers.EquatableArray<Optionary.Analyzers.Binding.TypeSpec!>
+Optionary.Analyzers.ConfigurationOptions.Types.init -> void
+Optionary.Analyzers.ConfigurationOptions.ValidateOnStart.get -> bool
+Optionary.Analyzers.ConfigurationOptions.ValidateOnStart.init -> void
+Optionary.Analyzers.ConfigurationOptions.ValidateWithZeroAlloc.get -> bool
+Optionary.Analyzers.ConfigurationOptions.ValidateWithZeroAlloc.init -> void
+Optionary.Analyzers.ConfigurationOptions.Version.get -> Optionary.Analyzers.Binding.BinderVersion
+Optionary.Analyzers.ConfigurationOptions.Version.init -> void
+Optionary.Analyzers.ConfigurationOptionsEmitter
+Optionary.Analyzers.ConfigurationSchemaPipeline
+Optionary.Analyzers.ConfigurationSection
+Optionary.Analyzers.ConfigurationSection.<Clone>$() -> Optionary.Analyzers.ConfigurationSection!
+Optionary.Analyzers.ConfigurationSection.ConfigurationSection(string! Path, bool RegisterOptions, bool ValidateOnStart, string! TypeName, Optionary.Analyzers.SchemaNode! Schema, Optionary.Analyzers.EquatableArray<Optionary.Analyzers.SchemaDefinition!> Definitions) -> void
+Optionary.Analyzers.ConfigurationSection.Deconstruct(out string! Path, out bool RegisterOptions, out bool ValidateOnStart, out string! TypeName, out Optionary.Analyzers.SchemaNode! Schema, out Optionary.Analyzers.EquatableArray<Optionary.Analyzers.SchemaDefinition!> Definitions) -> void
+Optionary.Analyzers.ConfigurationSection.Definitions.get -> Optionary.Analyzers.EquatableArray<Optionary.Analyzers.SchemaDefinition!>
+Optionary.Analyzers.ConfigurationSection.Definitions.init -> void
+Optionary.Analyzers.ConfigurationSection.Equals(Optionary.Analyzers.ConfigurationSection? other) -> bool
+Optionary.Analyzers.ConfigurationSection.Path.get -> string!
+Optionary.Analyzers.ConfigurationSection.Path.init -> void
+Optionary.Analyzers.ConfigurationSection.RegisterOptions.get -> bool
+Optionary.Analyzers.ConfigurationSection.RegisterOptions.init -> void
+Optionary.Analyzers.ConfigurationSection.Schema.get -> Optionary.Analyzers.SchemaNode!
+Optionary.Analyzers.ConfigurationSection.Schema.init -> void
+Optionary.Analyzers.ConfigurationSection.TypeName.get -> string!
+Optionary.Analyzers.ConfigurationSection.TypeName.init -> void
+Optionary.Analyzers.ConfigurationSection.ValidateOnStart.get -> bool
+Optionary.Analyzers.ConfigurationSection.ValidateOnStart.init -> void
+Optionary.Analyzers.ConfigurationValidator
+Optionary.Analyzers.ConfigurationValidator.<Clone>$() -> Optionary.Analyzers.ConfigurationValidator!
+Optionary.Analyzers.ConfigurationValidator.ConfigurationValidator(string! TypeName, Optionary.Analyzers.EquatableArray<string!> OptionsTypeNames) -> void
+Optionary.Analyzers.ConfigurationValidator.Deconstruct(out string! TypeName, out Optionary.Analyzers.EquatableArray<string!> OptionsTypeNames) -> void
+Optionary.Analyzers.ConfigurationValidator.Equals(Optionary.Analyzers.ConfigurationValidator? other) -> bool
+Optionary.Analyzers.ConfigurationValidator.OptionsTypeNames.get -> Optionary.Analyzers.EquatableArray<string!>
+Optionary.Analyzers.ConfigurationValidator.OptionsTypeNames.init -> void
+Optionary.Analyzers.ConfigurationValidator.TypeName.get -> string!
+Optionary.Analyzers.ConfigurationValidator.TypeName.init -> void
+Optionary.Analyzers.DiagnosticInfo
+Optionary.Analyzers.DiagnosticInfo.<Clone>$() -> Optionary.Analyzers.DiagnosticInfo!
+Optionary.Analyzers.DiagnosticInfo.Arguments.get -> Optionary.Analyzers.EquatableArray<string!>
+Optionary.Analyzers.DiagnosticInfo.Arguments.init -> void
+Optionary.Analyzers.DiagnosticInfo.Deconstruct(out Microsoft.CodeAnalysis.DiagnosticDescriptor! Descriptor, out Optionary.Analyzers.LocationInfo? Location, out Optionary.Analyzers.EquatableArray<string!> Arguments) -> void
+Optionary.Analyzers.DiagnosticInfo.Descriptor.get -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+Optionary.Analyzers.DiagnosticInfo.Descriptor.init -> void
+Optionary.Analyzers.DiagnosticInfo.DiagnosticInfo(Microsoft.CodeAnalysis.DiagnosticDescriptor! Descriptor, Optionary.Analyzers.LocationInfo? Location, Optionary.Analyzers.EquatableArray<string!> Arguments) -> void
+Optionary.Analyzers.DiagnosticInfo.Equals(Optionary.Analyzers.DiagnosticInfo? other) -> bool
+Optionary.Analyzers.DiagnosticInfo.Location.get -> Optionary.Analyzers.LocationInfo?
+Optionary.Analyzers.DiagnosticInfo.Location.init -> void
+Optionary.Analyzers.DiagnosticInfo.ToDiagnostic(Microsoft.CodeAnalysis.Compilation! compilation) -> Microsoft.CodeAnalysis.Diagnostic!
+Optionary.Analyzers.DocumentationReader
+Optionary.Analyzers.EquatableArray<T>
+Optionary.Analyzers.EquatableArray<T>.Equals(Optionary.Analyzers.EquatableArray<T> other) -> bool
+Optionary.Analyzers.EquatableArray<T>.EquatableArray() -> void
+Optionary.Analyzers.EquatableArray<T>.EquatableArray(System.Collections.Immutable.ImmutableArray<T> array) -> void
+Optionary.Analyzers.EquatableArray<T>.GetEnumerator() -> System.Collections.Immutable.ImmutableArray<T>.Enumerator
+Optionary.Analyzers.EquatableArray<T>.IsEmpty.get -> bool
+Optionary.Analyzers.EquatableArray<T>.Items.get -> System.Collections.Immutable.ImmutableArray<T>
+Optionary.Analyzers.EquatableArray<T>.Length.get -> int
+Optionary.Analyzers.EquatableArray<T>.this[int index].get -> T
+Optionary.Analyzers.EquatableArrayExtensions
+Optionary.Analyzers.JsonSchemaWriter
+Optionary.Analyzers.KeyNaming
+Optionary.Analyzers.KeyStyle
+Optionary.Analyzers.KeyStyle.Camel = 2 -> Optionary.Analyzers.KeyStyle
+Optionary.Analyzers.KeyStyle.Dash = 3 -> Optionary.Analyzers.KeyStyle
+Optionary.Analyzers.KeyStyle.Pascal = 1 -> Optionary.Analyzers.KeyStyle
+Optionary.Analyzers.KeyStyle.Undefined = 0 -> Optionary.Analyzers.KeyStyle
+Optionary.Analyzers.KeyStyle.Underscore = 4 -> Optionary.Analyzers.KeyStyle
+Optionary.Analyzers.LocationInfo
+Optionary.Analyzers.LocationInfo.<Clone>$() -> Optionary.Analyzers.LocationInfo!
+Optionary.Analyzers.LocationInfo.Deconstruct(out string! FilePath, out Microsoft.CodeAnalysis.Text.TextSpan Span, out Microsoft.CodeAnalysis.Text.LinePositionSpan LineSpan) -> void
+Optionary.Analyzers.LocationInfo.Equals(Optionary.Analyzers.LocationInfo? other) -> bool
+Optionary.Analyzers.LocationInfo.FilePath.get -> string!
+Optionary.Analyzers.LocationInfo.FilePath.init -> void
+Optionary.Analyzers.LocationInfo.LineSpan.get -> Microsoft.CodeAnalysis.Text.LinePositionSpan
+Optionary.Analyzers.LocationInfo.LineSpan.init -> void
+Optionary.Analyzers.LocationInfo.LocationInfo(string! FilePath, Microsoft.CodeAnalysis.Text.TextSpan Span, Microsoft.CodeAnalysis.Text.LinePositionSpan LineSpan) -> void
+Optionary.Analyzers.LocationInfo.Span.get -> Microsoft.CodeAnalysis.Text.TextSpan
+Optionary.Analyzers.LocationInfo.Span.init -> void
+Optionary.Analyzers.LocationInfo.ToLocation(Microsoft.CodeAnalysis.Compilation! compilation) -> Microsoft.CodeAnalysis.Location!
+Optionary.Analyzers.ModelBuilder
+Optionary.Analyzers.SchemaDefinition
+Optionary.Analyzers.SchemaDefinition.<Clone>$() -> Optionary.Analyzers.SchemaDefinition!
+Optionary.Analyzers.SchemaDefinition.Deconstruct(out string! Name, out Optionary.Analyzers.SchemaNode! Schema) -> void
+Optionary.Analyzers.SchemaDefinition.Equals(Optionary.Analyzers.SchemaDefinition? other) -> bool
+Optionary.Analyzers.SchemaDefinition.Name.get -> string!
+Optionary.Analyzers.SchemaDefinition.Name.init -> void
+Optionary.Analyzers.SchemaDefinition.Schema.get -> Optionary.Analyzers.SchemaNode!
+Optionary.Analyzers.SchemaDefinition.Schema.init -> void
+Optionary.Analyzers.SchemaDefinition.SchemaDefinition(string! Name, Optionary.Analyzers.SchemaNode! Schema) -> void
+Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaKind.Any = 0 -> Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaKind.Array = 6 -> Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaKind.Boolean = 5 -> Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaKind.Integer = 3 -> Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaKind.Map = 7 -> Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaKind.Number = 4 -> Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaKind.Object = 1 -> Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaKind.String = 2 -> Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaNode
+Optionary.Analyzers.SchemaNode.<Clone>$() -> Optionary.Analyzers.SchemaNode!
+Optionary.Analyzers.SchemaNode.ContentEncoding.get -> string?
+Optionary.Analyzers.SchemaNode.ContentEncoding.init -> void
+Optionary.Analyzers.SchemaNode.DefaultJson.get -> string?
+Optionary.Analyzers.SchemaNode.DefaultJson.init -> void
+Optionary.Analyzers.SchemaNode.Deprecated.get -> bool
+Optionary.Analyzers.SchemaNode.Deprecated.init -> void
+Optionary.Analyzers.SchemaNode.DeprecationMessage.get -> string?
+Optionary.Analyzers.SchemaNode.DeprecationMessage.init -> void
+Optionary.Analyzers.SchemaNode.Description.get -> string?
+Optionary.Analyzers.SchemaNode.Description.init -> void
+Optionary.Analyzers.SchemaNode.DocumentationAssembly.get -> string?
+Optionary.Analyzers.SchemaNode.DocumentationAssembly.init -> void
+Optionary.Analyzers.SchemaNode.DocumentationId.get -> string?
+Optionary.Analyzers.SchemaNode.DocumentationId.init -> void
+Optionary.Analyzers.SchemaNode.EnumValues.get -> Optionary.Analyzers.EquatableArray<string!>
+Optionary.Analyzers.SchemaNode.EnumValues.init -> void
+Optionary.Analyzers.SchemaNode.Equals(Optionary.Analyzers.SchemaNode? other) -> bool
+Optionary.Analyzers.SchemaNode.ExclusiveMaximum.get -> bool
+Optionary.Analyzers.SchemaNode.ExclusiveMaximum.init -> void
+Optionary.Analyzers.SchemaNode.ExclusiveMinimum.get -> bool
+Optionary.Analyzers.SchemaNode.ExclusiveMinimum.init -> void
+Optionary.Analyzers.SchemaNode.FlagsEnum.get -> bool
+Optionary.Analyzers.SchemaNode.FlagsEnum.init -> void
+Optionary.Analyzers.SchemaNode.Format.get -> string?
+Optionary.Analyzers.SchemaNode.Format.init -> void
+Optionary.Analyzers.SchemaNode.FormatHint.get -> string?
+Optionary.Analyzers.SchemaNode.FormatHint.init -> void
+Optionary.Analyzers.SchemaNode.Items.get -> Optionary.Analyzers.SchemaNode?
+Optionary.Analyzers.SchemaNode.Items.init -> void
+Optionary.Analyzers.SchemaNode.KeyNames.get -> Optionary.Analyzers.EquatableArray<string!>
+Optionary.Analyzers.SchemaNode.KeyNames.init -> void
+Optionary.Analyzers.SchemaNode.KeyPattern.get -> string?
+Optionary.Analyzers.SchemaNode.KeyPattern.init -> void
+Optionary.Analyzers.SchemaNode.Kind.get -> Optionary.Analyzers.SchemaKind
+Optionary.Analyzers.SchemaNode.Kind.init -> void
+Optionary.Analyzers.SchemaNode.Maximum.get -> string?
+Optionary.Analyzers.SchemaNode.Maximum.init -> void
+Optionary.Analyzers.SchemaNode.MaxItems.get -> int?
+Optionary.Analyzers.SchemaNode.MaxItems.init -> void
+Optionary.Analyzers.SchemaNode.MaxLength.get -> int?
+Optionary.Analyzers.SchemaNode.MaxLength.init -> void
+Optionary.Analyzers.SchemaNode.Minimum.get -> string?
+Optionary.Analyzers.SchemaNode.Minimum.init -> void
+Optionary.Analyzers.SchemaNode.MinItems.get -> int?
+Optionary.Analyzers.SchemaNode.MinItems.init -> void
+Optionary.Analyzers.SchemaNode.MinLength.get -> int?
+Optionary.Analyzers.SchemaNode.MinLength.init -> void
+Optionary.Analyzers.SchemaNode.Nullable.get -> bool
+Optionary.Analyzers.SchemaNode.Nullable.init -> void
+Optionary.Analyzers.SchemaNode.Pattern.get -> string?
+Optionary.Analyzers.SchemaNode.Pattern.init -> void
+Optionary.Analyzers.SchemaNode.Properties.get -> Optionary.Analyzers.EquatableArray<Optionary.Analyzers.SchemaProperty!>
+Optionary.Analyzers.SchemaNode.Properties.init -> void
+Optionary.Analyzers.SchemaNode.Reference.get -> string?
+Optionary.Analyzers.SchemaNode.Reference.init -> void
+Optionary.Analyzers.SchemaNode.SchemaNode() -> void
+Optionary.Analyzers.SchemaNode.Values.get -> Optionary.Analyzers.SchemaNode?
+Optionary.Analyzers.SchemaNode.Values.init -> void
+Optionary.Analyzers.SchemaProperty
+Optionary.Analyzers.SchemaProperty.<Clone>$() -> Optionary.Analyzers.SchemaProperty!
+Optionary.Analyzers.SchemaProperty.Deconstruct(out string! Key, out Optionary.Analyzers.SchemaNode! Schema, out bool Required) -> void
+Optionary.Analyzers.SchemaProperty.Equals(Optionary.Analyzers.SchemaProperty? other) -> bool
+Optionary.Analyzers.SchemaProperty.Key.get -> string!
+Optionary.Analyzers.SchemaProperty.Key.init -> void
+Optionary.Analyzers.SchemaProperty.Required.get -> bool
+Optionary.Analyzers.SchemaProperty.Required.init -> void
+Optionary.Analyzers.SchemaProperty.Schema.get -> Optionary.Analyzers.SchemaNode!
+Optionary.Analyzers.SchemaProperty.Schema.init -> void
+Optionary.Analyzers.SchemaProperty.SchemaProperty(string! Key, Optionary.Analyzers.SchemaNode! Schema, bool Required) -> void
+Optionary.Analyzers.ZeroAllocOptionsValidation
+override abstract Optionary.Analyzers.Binding.CollectionSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override abstract Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override abstract Optionary.Analyzers.Binding.ComplexTypeSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override abstract Optionary.Analyzers.Binding.SimpleTypeSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override Optionary.Analyzers.Binding.ArraySpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override Optionary.Analyzers.Binding.ArraySpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.ArraySpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.ArraySpec.ToString() -> string!
+override Optionary.Analyzers.Binding.CollectionSpec.EqualityContract.get -> System.Type!
+override Optionary.Analyzers.Binding.CollectionSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.CollectionSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.CollectionSpec.PrintMembers(System.Text.StringBuilder! builder) -> bool
+override Optionary.Analyzers.Binding.CollectionSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.EqualityContract.get -> System.Type!
+override Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.PrintMembers(System.Text.StringBuilder! builder) -> bool
+override Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.ComplexTypeSpec.EqualityContract.get -> System.Type!
+override Optionary.Analyzers.Binding.ComplexTypeSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.ComplexTypeSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.ComplexTypeSpec.PrintMembers(System.Text.StringBuilder! builder) -> bool
+override Optionary.Analyzers.Binding.ComplexTypeSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.ConfigurationSectionSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override Optionary.Analyzers.Binding.ConfigurationSectionSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.ConfigurationSectionSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.ConfigurationSectionSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.DictionarySpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override Optionary.Analyzers.Binding.DictionarySpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.DictionarySpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.DictionarySpec.ToString() -> string!
+override Optionary.Analyzers.Binding.EnumerableSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override Optionary.Analyzers.Binding.EnumerableSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.EnumerableSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.EnumerableSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.MemberSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.MemberSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.MemberSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.NullableSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override Optionary.Analyzers.Binding.NullableSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.NullableSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.NullableSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.ObjectSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override Optionary.Analyzers.Binding.ObjectSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.ObjectSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.ObjectSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.ParameterSpec.<Clone>$() -> Optionary.Analyzers.Binding.MemberSpec!
+override Optionary.Analyzers.Binding.ParameterSpec.CanGet.get -> bool
+override Optionary.Analyzers.Binding.ParameterSpec.CanSet.get -> bool
+override Optionary.Analyzers.Binding.ParameterSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.ParameterSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.ParameterSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.ParsableFromStringSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override Optionary.Analyzers.Binding.ParsableFromStringSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.ParsableFromStringSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.ParsableFromStringSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.PropertySpec.<Clone>$() -> Optionary.Analyzers.Binding.MemberSpec!
+override Optionary.Analyzers.Binding.PropertySpec.CanGet.get -> bool
+override Optionary.Analyzers.Binding.PropertySpec.CanSet.get -> bool
+override Optionary.Analyzers.Binding.PropertySpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.PropertySpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.PropertySpec.ToString() -> string!
+override Optionary.Analyzers.Binding.SimpleTypeSpec.EqualityContract.get -> System.Type!
+override Optionary.Analyzers.Binding.SimpleTypeSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.SimpleTypeSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.SimpleTypeSpec.PrintMembers(System.Text.StringBuilder! builder) -> bool
+override Optionary.Analyzers.Binding.SimpleTypeSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.SourceWriter.ToString() -> string!
+override Optionary.Analyzers.Binding.TypeRef.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.TypeRef.GetHashCode() -> int
+override Optionary.Analyzers.Binding.TypeRef.ToString() -> string!
+override Optionary.Analyzers.Binding.TypeSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.TypeSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.TypeSpec.ToString() -> string!
+override Optionary.Analyzers.Binding.UnsupportedTypeSpec.<Clone>$() -> Optionary.Analyzers.Binding.TypeSpec!
+override Optionary.Analyzers.Binding.UnsupportedTypeSpec.Equals(object? obj) -> bool
+override Optionary.Analyzers.Binding.UnsupportedTypeSpec.GetHashCode() -> int
+override Optionary.Analyzers.Binding.UnsupportedTypeSpec.ToString() -> string!
+override Optionary.Analyzers.ConfigurationDeclaration.Equals(object? obj) -> bool
+override Optionary.Analyzers.ConfigurationDeclaration.GetHashCode() -> int
+override Optionary.Analyzers.ConfigurationDeclaration.ToString() -> string!
+override Optionary.Analyzers.ConfigurationOptions.Equals(object? obj) -> bool
+override Optionary.Analyzers.ConfigurationOptions.GetHashCode() -> int
+override Optionary.Analyzers.ConfigurationOptions.ToString() -> string!
+override Optionary.Analyzers.ConfigurationSection.Equals(object? obj) -> bool
+override Optionary.Analyzers.ConfigurationSection.GetHashCode() -> int
+override Optionary.Analyzers.ConfigurationSection.ToString() -> string!
+override Optionary.Analyzers.ConfigurationValidator.Equals(object? obj) -> bool
+override Optionary.Analyzers.ConfigurationValidator.GetHashCode() -> int
+override Optionary.Analyzers.ConfigurationValidator.ToString() -> string!
+override Optionary.Analyzers.DiagnosticInfo.Equals(object? obj) -> bool
+override Optionary.Analyzers.DiagnosticInfo.GetHashCode() -> int
+override Optionary.Analyzers.DiagnosticInfo.ToString() -> string!
+override Optionary.Analyzers.EquatableArray<T>.Equals(object? obj) -> bool
+override Optionary.Analyzers.EquatableArray<T>.GetHashCode() -> int
+override Optionary.Analyzers.LocationInfo.Equals(object? obj) -> bool
+override Optionary.Analyzers.LocationInfo.GetHashCode() -> int
+override Optionary.Analyzers.LocationInfo.ToString() -> string!
+override Optionary.Analyzers.SchemaDefinition.Equals(object? obj) -> bool
+override Optionary.Analyzers.SchemaDefinition.GetHashCode() -> int
+override Optionary.Analyzers.SchemaDefinition.ToString() -> string!
+override Optionary.Analyzers.SchemaNode.Equals(object? obj) -> bool
+override Optionary.Analyzers.SchemaNode.GetHashCode() -> int
+override Optionary.Analyzers.SchemaNode.ToString() -> string!
+override Optionary.Analyzers.SchemaProperty.Equals(object? obj) -> bool
+override Optionary.Analyzers.SchemaProperty.GetHashCode() -> int
+override Optionary.Analyzers.SchemaProperty.ToString() -> string!
+override sealed Optionary.Analyzers.Binding.ArraySpec.Equals(Optionary.Analyzers.Binding.CollectionSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.CollectionSpec.Equals(Optionary.Analyzers.Binding.ComplexTypeSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.Equals(Optionary.Analyzers.Binding.CollectionSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.ComplexTypeSpec.Equals(Optionary.Analyzers.Binding.TypeSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.ConfigurationSectionSpec.Equals(Optionary.Analyzers.Binding.SimpleTypeSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.DictionarySpec.Equals(Optionary.Analyzers.Binding.CollectionWithCtorInitSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.EnumerableSpec.Equals(Optionary.Analyzers.Binding.CollectionWithCtorInitSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.NullableSpec.Equals(Optionary.Analyzers.Binding.TypeSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.ObjectSpec.Equals(Optionary.Analyzers.Binding.ComplexTypeSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.ParameterSpec.Equals(Optionary.Analyzers.Binding.MemberSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.ParsableFromStringSpec.Equals(Optionary.Analyzers.Binding.SimpleTypeSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.PropertySpec.Equals(Optionary.Analyzers.Binding.MemberSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.SimpleTypeSpec.Equals(Optionary.Analyzers.Binding.TypeSpec? other) -> bool
+override sealed Optionary.Analyzers.Binding.UnsupportedTypeSpec.Equals(Optionary.Analyzers.Binding.TypeSpec? other) -> bool
+static Optionary.Analyzers.Binding.ArraySpec.operator !=(Optionary.Analyzers.Binding.ArraySpec? left, Optionary.Analyzers.Binding.ArraySpec? right) -> bool
+static Optionary.Analyzers.Binding.ArraySpec.operator ==(Optionary.Analyzers.Binding.ArraySpec? left, Optionary.Analyzers.Binding.ArraySpec? right) -> bool
+static Optionary.Analyzers.Binding.BindingEmitter.BindMethodName(Optionary.Analyzers.Binding.TypeSpec! type) -> string!
+static Optionary.Analyzers.Binding.BindingEmitter.CreateMethodName(Optionary.Analyzers.Binding.TypeSpec! type) -> string!
+static Optionary.Analyzers.Binding.BindingEmitter.Emit(Optionary.Analyzers.Binding.BindingTypeIndex! typeIndex, Optionary.Analyzers.Binding.BindingMethods! methods, Optionary.Analyzers.Binding.BinderVersion version, System.Collections.Generic.IEnumerable<Optionary.Analyzers.Binding.ObjectSpec!>! bindRoots, System.Collections.Generic.IEnumerable<Optionary.Analyzers.Binding.ObjectSpec!>! createRoots) -> string!
+static Optionary.Analyzers.Binding.BindingParser.VersionOf(Microsoft.CodeAnalysis.Compilation! compilation) -> Optionary.Analyzers.Binding.BinderVersion
+static Optionary.Analyzers.Binding.BindingSyntax.EscapeIdentifier(string! identifier) -> string!
+static Optionary.Analyzers.Binding.BindingSyntax.FormatLiteral(object? value, Optionary.Analyzers.Binding.TypeRef! type) -> string!
+static Optionary.Analyzers.Binding.BindingSyntax.GetTypeNames(this Microsoft.CodeAnalysis.ITypeSymbol! type) -> (string! DisplayString, string! FullName)
+static Optionary.Analyzers.Binding.BindingSyntax.ToIdentifierCompatibleSubstring(this Microsoft.CodeAnalysis.ITypeSymbol! type) -> string!
+static Optionary.Analyzers.Binding.BindingTypeIndex.GetInstantiationTypeDisplayString(Optionary.Analyzers.Binding.CollectionWithCtorInitSpec! type) -> string!
+static Optionary.Analyzers.Binding.BindingTypeIndex.GetParseMethodName(Optionary.Analyzers.Binding.ParsableFromStringSpec! type) -> string!
+static Optionary.Analyzers.Binding.BindingTypeIndex.GetPopulationCastTypeDisplayString(Optionary.Analyzers.Binding.CollectionWithCtorInitSpec! type) -> string!
+static Optionary.Analyzers.Binding.CollectionSpec.operator !=(Optionary.Analyzers.Binding.CollectionSpec? left, Optionary.Analyzers.Binding.CollectionSpec? right) -> bool
+static Optionary.Analyzers.Binding.CollectionSpec.operator ==(Optionary.Analyzers.Binding.CollectionSpec? left, Optionary.Analyzers.Binding.CollectionSpec? right) -> bool
+static Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.operator !=(Optionary.Analyzers.Binding.CollectionWithCtorInitSpec? left, Optionary.Analyzers.Binding.CollectionWithCtorInitSpec? right) -> bool
+static Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.operator ==(Optionary.Analyzers.Binding.CollectionWithCtorInitSpec? left, Optionary.Analyzers.Binding.CollectionWithCtorInitSpec? right) -> bool
+static Optionary.Analyzers.Binding.ComplexTypeSpec.operator !=(Optionary.Analyzers.Binding.ComplexTypeSpec? left, Optionary.Analyzers.Binding.ComplexTypeSpec? right) -> bool
+static Optionary.Analyzers.Binding.ComplexTypeSpec.operator ==(Optionary.Analyzers.Binding.ComplexTypeSpec? left, Optionary.Analyzers.Binding.ComplexTypeSpec? right) -> bool
+static Optionary.Analyzers.Binding.ConfigurationSectionSpec.operator !=(Optionary.Analyzers.Binding.ConfigurationSectionSpec? left, Optionary.Analyzers.Binding.ConfigurationSectionSpec? right) -> bool
+static Optionary.Analyzers.Binding.ConfigurationSectionSpec.operator ==(Optionary.Analyzers.Binding.ConfigurationSectionSpec? left, Optionary.Analyzers.Binding.ConfigurationSectionSpec? right) -> bool
+static Optionary.Analyzers.Binding.DictionarySpec.operator !=(Optionary.Analyzers.Binding.DictionarySpec? left, Optionary.Analyzers.Binding.DictionarySpec? right) -> bool
+static Optionary.Analyzers.Binding.DictionarySpec.operator ==(Optionary.Analyzers.Binding.DictionarySpec? left, Optionary.Analyzers.Binding.DictionarySpec? right) -> bool
+static Optionary.Analyzers.Binding.EnumerableSpec.operator !=(Optionary.Analyzers.Binding.EnumerableSpec? left, Optionary.Analyzers.Binding.EnumerableSpec? right) -> bool
+static Optionary.Analyzers.Binding.EnumerableSpec.operator ==(Optionary.Analyzers.Binding.EnumerableSpec? left, Optionary.Analyzers.Binding.EnumerableSpec? right) -> bool
+static Optionary.Analyzers.Binding.MemberSpec.operator !=(Optionary.Analyzers.Binding.MemberSpec? left, Optionary.Analyzers.Binding.MemberSpec? right) -> bool
+static Optionary.Analyzers.Binding.MemberSpec.operator ==(Optionary.Analyzers.Binding.MemberSpec? left, Optionary.Analyzers.Binding.MemberSpec? right) -> bool
+static Optionary.Analyzers.Binding.NullableSpec.operator !=(Optionary.Analyzers.Binding.NullableSpec? left, Optionary.Analyzers.Binding.NullableSpec? right) -> bool
+static Optionary.Analyzers.Binding.NullableSpec.operator ==(Optionary.Analyzers.Binding.NullableSpec? left, Optionary.Analyzers.Binding.NullableSpec? right) -> bool
+static Optionary.Analyzers.Binding.ObjectSpec.operator !=(Optionary.Analyzers.Binding.ObjectSpec? left, Optionary.Analyzers.Binding.ObjectSpec? right) -> bool
+static Optionary.Analyzers.Binding.ObjectSpec.operator ==(Optionary.Analyzers.Binding.ObjectSpec? left, Optionary.Analyzers.Binding.ObjectSpec? right) -> bool
+static Optionary.Analyzers.Binding.ParameterSpec.operator !=(Optionary.Analyzers.Binding.ParameterSpec? left, Optionary.Analyzers.Binding.ParameterSpec? right) -> bool
+static Optionary.Analyzers.Binding.ParameterSpec.operator ==(Optionary.Analyzers.Binding.ParameterSpec? left, Optionary.Analyzers.Binding.ParameterSpec? right) -> bool
+static Optionary.Analyzers.Binding.ParsableFromStringSpec.operator !=(Optionary.Analyzers.Binding.ParsableFromStringSpec? left, Optionary.Analyzers.Binding.ParsableFromStringSpec? right) -> bool
+static Optionary.Analyzers.Binding.ParsableFromStringSpec.operator ==(Optionary.Analyzers.Binding.ParsableFromStringSpec? left, Optionary.Analyzers.Binding.ParsableFromStringSpec? right) -> bool
+static Optionary.Analyzers.Binding.PropertySpec.operator !=(Optionary.Analyzers.Binding.PropertySpec? left, Optionary.Analyzers.Binding.PropertySpec? right) -> bool
+static Optionary.Analyzers.Binding.PropertySpec.operator ==(Optionary.Analyzers.Binding.PropertySpec? left, Optionary.Analyzers.Binding.PropertySpec? right) -> bool
+static Optionary.Analyzers.Binding.SimpleTypeSpec.operator !=(Optionary.Analyzers.Binding.SimpleTypeSpec? left, Optionary.Analyzers.Binding.SimpleTypeSpec? right) -> bool
+static Optionary.Analyzers.Binding.SimpleTypeSpec.operator ==(Optionary.Analyzers.Binding.SimpleTypeSpec? left, Optionary.Analyzers.Binding.SimpleTypeSpec? right) -> bool
+static Optionary.Analyzers.Binding.TypeRef.From(Microsoft.CodeAnalysis.ITypeSymbol! type) -> Optionary.Analyzers.Binding.TypeRef!
+static Optionary.Analyzers.Binding.TypeRef.operator !=(Optionary.Analyzers.Binding.TypeRef? left, Optionary.Analyzers.Binding.TypeRef? right) -> bool
+static Optionary.Analyzers.Binding.TypeRef.operator ==(Optionary.Analyzers.Binding.TypeRef? left, Optionary.Analyzers.Binding.TypeRef? right) -> bool
+static Optionary.Analyzers.Binding.TypeSpec.operator !=(Optionary.Analyzers.Binding.TypeSpec? left, Optionary.Analyzers.Binding.TypeSpec? right) -> bool
+static Optionary.Analyzers.Binding.TypeSpec.operator ==(Optionary.Analyzers.Binding.TypeSpec? left, Optionary.Analyzers.Binding.TypeSpec? right) -> bool
+static Optionary.Analyzers.Binding.UnsupportedTypeSpec.operator !=(Optionary.Analyzers.Binding.UnsupportedTypeSpec? left, Optionary.Analyzers.Binding.UnsupportedTypeSpec? right) -> bool
+static Optionary.Analyzers.Binding.UnsupportedTypeSpec.operator ==(Optionary.Analyzers.Binding.UnsupportedTypeSpec? left, Optionary.Analyzers.Binding.UnsupportedTypeSpec? right) -> bool
+static Optionary.Analyzers.ConfigurationDeclaration.operator !=(Optionary.Analyzers.ConfigurationDeclaration? left, Optionary.Analyzers.ConfigurationDeclaration? right) -> bool
+static Optionary.Analyzers.ConfigurationDeclaration.operator ==(Optionary.Analyzers.ConfigurationDeclaration? left, Optionary.Analyzers.ConfigurationDeclaration? right) -> bool
+static Optionary.Analyzers.ConfigurationHelpers.AddAssemblyAttribute(string! key, string? value) -> Microsoft.CodeAnalysis.CSharp.Syntax.AttributeListSyntax!
+static Optionary.Analyzers.ConfigurationHelpers.AddSharedTrivia(this Microsoft.CodeAnalysis.CSharp.Syntax.CompilationUnitSyntax! source) -> Microsoft.CodeAnalysis.CSharp.Syntax.CompilationUnitSyntax!
+static Optionary.Analyzers.ConfigurationHelpers.GetBuildProperty<T>(this Microsoft.CodeAnalysis.Diagnostics.AnalyzerConfigOptions! options, string! propertyName, System.Func<string!, T?>! transform) -> T?
+static Optionary.Analyzers.ConfigurationHelpers.IsOpenGenericType(this Microsoft.CodeAnalysis.INamedTypeSymbol! type) -> bool
+static Optionary.Analyzers.ConfigurationOptions.operator !=(Optionary.Analyzers.ConfigurationOptions? left, Optionary.Analyzers.ConfigurationOptions? right) -> bool
+static Optionary.Analyzers.ConfigurationOptions.operator ==(Optionary.Analyzers.ConfigurationOptions? left, Optionary.Analyzers.ConfigurationOptions? right) -> bool
+static Optionary.Analyzers.ConfigurationOptionsEmitter.Emit(string? rootNamespace, Optionary.Analyzers.EquatableArray<Optionary.Analyzers.ConfigurationOptions!> registrations, Optionary.Analyzers.EquatableArray<Optionary.Analyzers.ConfigurationValidator!> validators, string? zeroAllocExtensions = null) -> string!
+static Optionary.Analyzers.ConfigurationOptionsEmitter.EmitEmpty(string? rootNamespace, Microsoft.CodeAnalysis.CSharp.LanguageVersion languageVersion) -> string!
+static Optionary.Analyzers.ConfigurationOptionsEmitter.ReadValidator(Microsoft.CodeAnalysis.INamedTypeSymbol! type, Microsoft.CodeAnalysis.Compilation! compilation) -> Optionary.Analyzers.ConfigurationValidator?
+static Optionary.Analyzers.ConfigurationSchemaPipeline.Register(Microsoft.CodeAnalysis.IncrementalGeneratorInitializationContext context) -> void
+static Optionary.Analyzers.ConfigurationSection.operator !=(Optionary.Analyzers.ConfigurationSection? left, Optionary.Analyzers.ConfigurationSection? right) -> bool
+static Optionary.Analyzers.ConfigurationSection.operator ==(Optionary.Analyzers.ConfigurationSection? left, Optionary.Analyzers.ConfigurationSection? right) -> bool
+static Optionary.Analyzers.ConfigurationValidator.operator !=(Optionary.Analyzers.ConfigurationValidator? left, Optionary.Analyzers.ConfigurationValidator? right) -> bool
+static Optionary.Analyzers.ConfigurationValidator.operator ==(Optionary.Analyzers.ConfigurationValidator? left, Optionary.Analyzers.ConfigurationValidator? right) -> bool
+static Optionary.Analyzers.DiagnosticInfo.Create(Microsoft.CodeAnalysis.DiagnosticDescriptor! descriptor, Microsoft.CodeAnalysis.Location? location, params string![]! arguments) -> Optionary.Analyzers.DiagnosticInfo!
+static Optionary.Analyzers.DiagnosticInfo.operator !=(Optionary.Analyzers.DiagnosticInfo? left, Optionary.Analyzers.DiagnosticInfo? right) -> bool
+static Optionary.Analyzers.DiagnosticInfo.operator ==(Optionary.Analyzers.DiagnosticInfo? left, Optionary.Analyzers.DiagnosticInfo? right) -> bool
+static Optionary.Analyzers.DocumentationReader.Parameter(Microsoft.CodeAnalysis.ISymbol! owner, string! name, System.Threading.CancellationToken cancellationToken) -> string?
+static Optionary.Analyzers.DocumentationReader.ReadDocumentationFile(string! text, System.Collections.Generic.ISet<string!>! ids) -> System.Collections.Generic.Dictionary<string!, string!>!
+static Optionary.Analyzers.DocumentationReader.Summary(Microsoft.CodeAnalysis.ISymbol! symbol, System.Threading.CancellationToken cancellationToken) -> string?
+static Optionary.Analyzers.EquatableArray<T>.Empty.get -> Optionary.Analyzers.EquatableArray<T>
+static Optionary.Analyzers.EquatableArray<T>.operator !=(Optionary.Analyzers.EquatableArray<T> left, Optionary.Analyzers.EquatableArray<T> right) -> bool
+static Optionary.Analyzers.EquatableArray<T>.operator ==(Optionary.Analyzers.EquatableArray<T> left, Optionary.Analyzers.EquatableArray<T> right) -> bool
+static Optionary.Analyzers.EquatableArrayExtensions.ToEquatableArray<T>(this System.Collections.Generic.IEnumerable<T>! items) -> Optionary.Analyzers.EquatableArray<T>
+static Optionary.Analyzers.JsonSchemaWriter.CaseInsensitivePattern(System.Collections.Generic.IEnumerable<string!>! literals) -> string!
+static Optionary.Analyzers.JsonSchemaWriter.String(string! value) -> string!
+static Optionary.Analyzers.JsonSchemaWriter.Write(Optionary.Analyzers.ConfigurationSection! section, bool includeRequired) -> string!
+static Optionary.Analyzers.KeyNaming.Apply(string! name, Optionary.Analyzers.KeyStyle style) -> string!
+static Optionary.Analyzers.KeyNaming.Camel(string! name) -> string!
+static Optionary.Analyzers.KeyNaming.Dash(string! name) -> string!
+static Optionary.Analyzers.KeyNaming.Pascal(string! name) -> string!
+static Optionary.Analyzers.KeyNaming.Underscore(string! name) -> string!
+static Optionary.Analyzers.LocationInfo.From(Microsoft.CodeAnalysis.Location? location) -> Optionary.Analyzers.LocationInfo?
+static Optionary.Analyzers.LocationInfo.operator !=(Optionary.Analyzers.LocationInfo? left, Optionary.Analyzers.LocationInfo? right) -> bool
+static Optionary.Analyzers.LocationInfo.operator ==(Optionary.Analyzers.LocationInfo? left, Optionary.Analyzers.LocationInfo? right) -> bool
+static Optionary.Analyzers.ModelBuilder.Build(Microsoft.CodeAnalysis.AttributeData! attribute, Microsoft.CodeAnalysis.INamedTypeSymbol? attributedType, Microsoft.CodeAnalysis.Compilation! compilation, System.Threading.CancellationToken cancellationToken) -> Optionary.Analyzers.ConfigurationDeclaration!
+static Optionary.Analyzers.ModelBuilder.StripSectionSuffix(string! typeName) -> string!
+static Optionary.Analyzers.SchemaDefinition.operator !=(Optionary.Analyzers.SchemaDefinition? left, Optionary.Analyzers.SchemaDefinition? right) -> bool
+static Optionary.Analyzers.SchemaDefinition.operator ==(Optionary.Analyzers.SchemaDefinition? left, Optionary.Analyzers.SchemaDefinition? right) -> bool
+static Optionary.Analyzers.SchemaNode.operator !=(Optionary.Analyzers.SchemaNode? left, Optionary.Analyzers.SchemaNode? right) -> bool
+static Optionary.Analyzers.SchemaNode.operator ==(Optionary.Analyzers.SchemaNode? left, Optionary.Analyzers.SchemaNode? right) -> bool
+static Optionary.Analyzers.SchemaProperty.operator !=(Optionary.Analyzers.SchemaProperty? left, Optionary.Analyzers.SchemaProperty? right) -> bool
+static Optionary.Analyzers.SchemaProperty.operator ==(Optionary.Analyzers.SchemaProperty? left, Optionary.Analyzers.SchemaProperty? right) -> bool
+static Optionary.Analyzers.ZeroAllocOptionsValidation.Applies(Microsoft.CodeAnalysis.ITypeSymbol! type, Microsoft.CodeAnalysis.Compilation! compilation, out string? asyncRule) -> bool
+static Optionary.Analyzers.ZeroAllocOptionsValidation.ExtensionsClass(string? accessibility) -> string!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.ConfigurationKeyCollision -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.ConfigurationKeyStyleConflict -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.ConfigurationSchemaFailed -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.ConfigurationTypeDeclaredTwice -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.ConfigurationTypeTooLarge -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.InexpressibleConfigurationAnnotation -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.InvalidConfigurationSection -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.InvalidConfigurationType -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.UnsupportedConfigurationConstructor -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.UnsupportedConfigurationMember -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.UnsupportedLanguageVersion -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationDiagnostics.ZeroAllocAsyncOptionsValidation -> Microsoft.CodeAnalysis.DiagnosticDescriptor!
+static readonly Optionary.Analyzers.ConfigurationHelpers.CompilerGeneratedAttributes -> Microsoft.CodeAnalysis.CSharp.Syntax.AttributeListSyntax!
+virtual Optionary.Analyzers.Binding.CollectionSpec.Equals(Optionary.Analyzers.Binding.CollectionSpec? other) -> bool
+virtual Optionary.Analyzers.Binding.CollectionWithCtorInitSpec.Equals(Optionary.Analyzers.Binding.CollectionWithCtorInitSpec? other) -> bool
+virtual Optionary.Analyzers.Binding.ComplexTypeSpec.Equals(Optionary.Analyzers.Binding.ComplexTypeSpec? other) -> bool
+virtual Optionary.Analyzers.Binding.MemberSpec.EqualityContract.get -> System.Type!
+virtual Optionary.Analyzers.Binding.MemberSpec.Equals(Optionary.Analyzers.Binding.MemberSpec? other) -> bool
+virtual Optionary.Analyzers.Binding.MemberSpec.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Optionary.Analyzers.Binding.SimpleTypeSpec.Equals(Optionary.Analyzers.Binding.SimpleTypeSpec? other) -> bool
+virtual Optionary.Analyzers.Binding.TypeSpec.EqualityContract.get -> System.Type!
+virtual Optionary.Analyzers.Binding.TypeSpec.Equals(Optionary.Analyzers.Binding.TypeSpec? other) -> bool
+virtual Optionary.Analyzers.Binding.TypeSpec.PrintMembers(System.Text.StringBuilder! builder) -> bool
+~const Optionary.Analyzers.AssemblyInfo.Attributes.Company = "Rocket Surgeons Guild" -> string
+~const Optionary.Analyzers.AssemblyInfo.Attributes.Configuration = "Debug" -> string
+~const Optionary.Analyzers.AssemblyInfo.Attributes.Copyright = "Copyright Rocket Surgeons Guild © 2026" -> string
+~const Optionary.Analyzers.AssemblyInfo.Attributes.FileVersion = "1.0.0.0" -> string
+~const Optionary.Analyzers.AssemblyInfo.Attributes.InformationalVersion = "1.0.0+3194220ec42c4d6986138dfbf375d60e18156d5e" -> string
+~const Optionary.Analyzers.AssemblyInfo.Attributes.Product = "Optionary.Analyzers" -> string
+~const Optionary.Analyzers.AssemblyInfo.Attributes.Title = "Optionary.Analyzers" -> string
+~const Optionary.Analyzers.AssemblyInfo.Attributes.Version = "1.0.0.0" -> string
+~const Optionary.Analyzers.AssemblyInfo.Git.Branch = "claude/api-tracking-sdk-default" -> string
+~const Optionary.Analyzers.AssemblyInfo.Git.Commit = "3194220ec42c4d6986138dfbf375d60e18156d5e" -> string
+~const Optionary.Analyzers.AssemblyInfo.Git.Root = "/Users/david/Development/RocketSurgeonsGuild/Optionary/.claude/worktrees/zeroalloc-mapping-migration-98dc80/" -> string
+~const Optionary.Analyzers.AssemblyInfo.Git.Sha = "3194220ec" -> string
+~const Optionary.Analyzers.AssemblyInfo.Git.Url = "https://github.com/RocketSurgeonsGuild/Optionary.git" -> string
+~const Optionary.Analyzers.AssemblyInfo.Project.AssemblyName = "Optionary.Analyzers" -> string
+~const Optionary.Analyzers.AssemblyInfo.Project.RootNamespace = "Optionary.Analyzers" -> string
+~const Optionary.Analyzers.AssemblyInfo.Project.RuntimeIdentifier = "" -> string
+~const Optionary.Analyzers.AssemblyInfo.Project.RuntimeIdentifiers = "" -> string
+~const Optionary.Analyzers.AssemblyInfo.Project.TargetFrameworkIdentifier = ".NETStandard" -> string
+~const Optionary.Analyzers.AssemblyInfo.Project.TargetFrameworkMoniker = ".NETStandard,Version=v2.0" -> string
+~const Optionary.Analyzers.AssemblyInfo.Project.TargetFrameworkVersion = "v2.0" -> string
+~JetBrains.Annotations.AspAttributeRoutingAttribute.HttpVerb.get -> string
+~JetBrains.Annotations.AspAttributeRoutingAttribute.HttpVerb.set -> void
+~JetBrains.Annotations.AspChildControlTypeAttribute.AspChildControlTypeAttribute(string tagName, System.Type controlType) -> void
+~JetBrains.Annotations.AspChildControlTypeAttribute.ControlType.get -> System.Type
+~JetBrains.Annotations.AspChildControlTypeAttribute.TagName.get -> string
+~JetBrains.Annotations.AspMinimalApiDeclarationAttribute.HttpVerb.get -> string
+~JetBrains.Annotations.AspMinimalApiDeclarationAttribute.HttpVerb.set -> void
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.BodyType.get -> System.Type
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.BodyType.set -> void
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.HttpVerb.get -> string
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.HttpVerb.set -> void
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.QueryParameters.get -> string
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.QueryParameters.set -> void
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.RouteTemplate.get -> string
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.RouteTemplate.set -> void
+~JetBrains.Annotations.AspMvcActionAttribute.AnonymousProperty.get -> string
+~JetBrains.Annotations.AspMvcActionAttribute.AspMvcActionAttribute(string anonymousProperty) -> void
+~JetBrains.Annotations.AspMvcAreaAttribute.AnonymousProperty.get -> string
+~JetBrains.Annotations.AspMvcAreaAttribute.AspMvcAreaAttribute(string anonymousProperty) -> void
+~JetBrains.Annotations.AspMvcAreaMasterLocationFormatAttribute.AspMvcAreaMasterLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcAreaMasterLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcAreaPartialViewLocationFormatAttribute.AspMvcAreaPartialViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcAreaPartialViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcAreaViewComponentViewLocationFormatAttribute.AspMvcAreaViewComponentViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcAreaViewComponentViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcAreaViewLocationFormatAttribute.AspMvcAreaViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcAreaViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcControllerAttribute.AnonymousProperty.get -> string
+~JetBrains.Annotations.AspMvcControllerAttribute.AspMvcControllerAttribute(string anonymousProperty) -> void
+~JetBrains.Annotations.AspMvcMasterLocationFormatAttribute.AspMvcMasterLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcMasterLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcPartialViewLocationFormatAttribute.AspMvcPartialViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcPartialViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcViewComponentViewLocationFormatAttribute.AspMvcViewComponentViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcViewComponentViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcViewLocationFormatAttribute.AspMvcViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspRequiredAttributeAttribute.AspRequiredAttributeAttribute(string attribute) -> void
+~JetBrains.Annotations.AspRequiredAttributeAttribute.Attribute.get -> string
+~JetBrains.Annotations.AspRouteConventionAttribute.AspRouteConventionAttribute(string predefinedPattern) -> void
+~JetBrains.Annotations.AspRouteConventionAttribute.PredefinedPattern.get -> string
+~JetBrains.Annotations.BaseTypeRequiredAttribute.BaseType.get -> System.Type
+~JetBrains.Annotations.BaseTypeRequiredAttribute.BaseTypeRequiredAttribute(System.Type baseType) -> void
+~JetBrains.Annotations.CodeTemplateAttribute.CodeTemplateAttribute(string searchTemplate) -> void
+~JetBrains.Annotations.CodeTemplateAttribute.Message.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.Message.set -> void
+~JetBrains.Annotations.CodeTemplateAttribute.ReplaceMessage.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.ReplaceMessage.set -> void
+~JetBrains.Annotations.CodeTemplateAttribute.ReplaceTemplate.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.ReplaceTemplate.set -> void
+~JetBrains.Annotations.CodeTemplateAttribute.SearchTemplate.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.SuppressionKey.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.SuppressionKey.set -> void
+~JetBrains.Annotations.ContractAnnotationAttribute.Contract.get -> string
+~JetBrains.Annotations.ContractAnnotationAttribute.ContractAnnotationAttribute(string contract) -> void
+~JetBrains.Annotations.ContractAnnotationAttribute.ContractAnnotationAttribute(string contract, bool forceFullStates) -> void
+~JetBrains.Annotations.DebuggerGlobalWatchAttribute.Name.get -> string
+~JetBrains.Annotations.DebuggerGlobalWatchAttribute.Name.set -> void
+~JetBrains.Annotations.HtmlAttributeValueAttribute.HtmlAttributeValueAttribute(string name) -> void
+~JetBrains.Annotations.HtmlAttributeValueAttribute.Name.get -> string
+~JetBrains.Annotations.HtmlElementAttributesAttribute.HtmlElementAttributesAttribute(string name) -> void
+~JetBrains.Annotations.HtmlElementAttributesAttribute.Name.get -> string
+~JetBrains.Annotations.LanguageInjectionAttribute.InjectedLanguageName.get -> string
+~JetBrains.Annotations.LanguageInjectionAttribute.LanguageInjectionAttribute(string injectedLanguage) -> void
+~JetBrains.Annotations.LanguageInjectionAttribute.Prefix.get -> string
+~JetBrains.Annotations.LanguageInjectionAttribute.Prefix.set -> void
+~JetBrains.Annotations.LanguageInjectionAttribute.Suffix.get -> string
+~JetBrains.Annotations.LanguageInjectionAttribute.Suffix.set -> void
+~JetBrains.Annotations.MacroAttribute.Expression.get -> string
+~JetBrains.Annotations.MacroAttribute.Expression.set -> void
+~JetBrains.Annotations.MacroAttribute.Target.get -> string
+~JetBrains.Annotations.MacroAttribute.Target.set -> void
+~JetBrains.Annotations.MustUseReturnValueAttribute.Justification.get -> string
+~JetBrains.Annotations.MustUseReturnValueAttribute.MustUseReturnValueAttribute(string justification) -> void
+~JetBrains.Annotations.NotifyPropertyChangedInvocatorAttribute.NotifyPropertyChangedInvocatorAttribute(string parameterName) -> void
+~JetBrains.Annotations.NotifyPropertyChangedInvocatorAttribute.ParameterName.get -> string
+~JetBrains.Annotations.PathReferenceAttribute.BasePath.get -> string
+~JetBrains.Annotations.PathReferenceAttribute.PathReferenceAttribute(string basePath) -> void
+~JetBrains.Annotations.PublicAPIAttribute.Comment.get -> string
+~JetBrains.Annotations.PublicAPIAttribute.PublicAPIAttribute(string comment) -> void
+~JetBrains.Annotations.RazorDirectiveAttribute.Directive.get -> string
+~JetBrains.Annotations.RazorDirectiveAttribute.RazorDirectiveAttribute(string directive) -> void
+~JetBrains.Annotations.RazorImportNamespaceAttribute.Name.get -> string
+~JetBrains.Annotations.RazorImportNamespaceAttribute.RazorImportNamespaceAttribute(string name) -> void
+~JetBrains.Annotations.RazorInjectionAttribute.FieldName.get -> string
+~JetBrains.Annotations.RazorInjectionAttribute.RazorInjectionAttribute(string type, string fieldName) -> void
+~JetBrains.Annotations.RazorInjectionAttribute.Type.get -> string
+~JetBrains.Annotations.RazorPageBaseTypeAttribute.BaseType.get -> string
+~JetBrains.Annotations.RazorPageBaseTypeAttribute.PageName.get -> string
+~JetBrains.Annotations.RazorPageBaseTypeAttribute.RazorPageBaseTypeAttribute(string baseType) -> void
+~JetBrains.Annotations.RazorPageBaseTypeAttribute.RazorPageBaseTypeAttribute(string baseType, string pageName) -> void
+~JetBrains.Annotations.RouteParameterConstraintAttribute.ConstraintName.get -> string
+~JetBrains.Annotations.RouteParameterConstraintAttribute.ProposedType.get -> System.Type
+~JetBrains.Annotations.RouteParameterConstraintAttribute.ProposedType.set -> void
+~JetBrains.Annotations.RouteParameterConstraintAttribute.RouteParameterConstraintAttribute(string constraintName) -> void
+~JetBrains.Annotations.StringFormatMethodAttribute.FormatParameterName.get -> string
+~JetBrains.Annotations.StringFormatMethodAttribute.StringFormatMethodAttribute(string formatParameterName) -> void
+~JetBrains.Annotations.TestSubjectAttribute.Subject.get -> System.Type
+~JetBrains.Annotations.TestSubjectAttribute.TestSubjectAttribute(System.Type subject) -> void
+~JetBrains.Annotations.UriStringAttribute.HttpVerb.get -> string
+~JetBrains.Annotations.UriStringAttribute.UriStringAttribute(string httpVerb) -> void
+~JetBrains.Annotations.UsedImplicitlyAttribute.Reason.get -> string
+~JetBrains.Annotations.UsedImplicitlyAttribute.Reason.set -> void
+~JetBrains.Annotations.ValueProviderAttribute.Name.get -> string
+~JetBrains.Annotations.ValueProviderAttribute.ValueProviderAttribute(string name) -> void
+~JetBrains.Annotations.ValueRangeAttribute.From.get -> object
+~JetBrains.Annotations.ValueRangeAttribute.To.get -> object

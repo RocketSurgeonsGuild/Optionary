@@ -1,1 +1,489 @@
 #nullable enable
+const Optionary.Build.Tasks.ConfigurationSchemaDocument.Draft = "http://json-schema.org/draft-07/schema#" -> string!
+const Optionary.Build.Tasks.ConfigurationSchemaFragment.DefinitionReferencePrefix = "#/definitions/" -> string!
+const Optionary.Build.Tasks.ConfigurationSchemaFragment.KeyPrefix = "Optionary.Schema." -> string!
+const Optionary.Build.Tasks.ConfigurationSchemaFragment.VersionPrefix = "Optionary.Schema.v1:" -> string!
+const Optionary.Build.Tasks.EditorSettingsMappings.JsonSchemasKey = "json.schemas" -> string!
+const Optionary.Build.Tasks.EditorSettingsMappings.TomlAssociationsKey = "evenBetterToml.schema.associations" -> string!
+const Optionary.Build.Tasks.EditorSettingsMappings.YamlSchemasKey = "yaml.schemas" -> string!
+const Optionary.Build.Tasks.SchemaStoreAppSettings.DefinitionName = "SchemaStoreAppSettings" -> string!
+const Optionary.Build.Tasks.SchemaStoreAppSettings.Reference = "#/definitions/SchemaStoreAppSettings" -> string!
+const Optionary.Build.Tasks.SchemaStoreAppSettings.SourceUrl = "https://json.schemastore.org/appsettings.json" -> string!
+JetBrains.Annotations.AspAttributeRoutingAttribute
+JetBrains.Annotations.AspAttributeRoutingAttribute.AspAttributeRoutingAttribute() -> void
+JetBrains.Annotations.AspChildControlTypeAttribute
+JetBrains.Annotations.AspDataFieldAttribute
+JetBrains.Annotations.AspDataFieldAttribute.AspDataFieldAttribute() -> void
+JetBrains.Annotations.AspDataFieldsAttribute
+JetBrains.Annotations.AspDataFieldsAttribute.AspDataFieldsAttribute() -> void
+JetBrains.Annotations.AspDefaultRouteValuesAttribute
+JetBrains.Annotations.AspDefaultRouteValuesAttribute.AspDefaultRouteValuesAttribute() -> void
+JetBrains.Annotations.AspMethodPropertyAttribute
+JetBrains.Annotations.AspMethodPropertyAttribute.AspMethodPropertyAttribute() -> void
+JetBrains.Annotations.AspMinimalApiDeclarationAttribute
+JetBrains.Annotations.AspMinimalApiDeclarationAttribute.AspMinimalApiDeclarationAttribute() -> void
+JetBrains.Annotations.AspMinimalApiGroupAttribute
+JetBrains.Annotations.AspMinimalApiGroupAttribute.AspMinimalApiGroupAttribute() -> void
+JetBrains.Annotations.AspMinimalApiHandlerAttribute
+JetBrains.Annotations.AspMinimalApiHandlerAttribute.AspMinimalApiHandlerAttribute() -> void
+JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute
+JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.AspMinimalApiImplicitEndpointDeclarationAttribute() -> void
+JetBrains.Annotations.AspMvcActionAttribute
+JetBrains.Annotations.AspMvcActionAttribute.AspMvcActionAttribute() -> void
+JetBrains.Annotations.AspMvcActionSelectorAttribute
+JetBrains.Annotations.AspMvcActionSelectorAttribute.AspMvcActionSelectorAttribute() -> void
+JetBrains.Annotations.AspMvcAreaAttribute
+JetBrains.Annotations.AspMvcAreaAttribute.AspMvcAreaAttribute() -> void
+JetBrains.Annotations.AspMvcAreaMasterLocationFormatAttribute
+JetBrains.Annotations.AspMvcAreaPartialViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcAreaViewComponentViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcAreaViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcControllerAttribute
+JetBrains.Annotations.AspMvcControllerAttribute.AspMvcControllerAttribute() -> void
+JetBrains.Annotations.AspMvcDisplayTemplateAttribute
+JetBrains.Annotations.AspMvcDisplayTemplateAttribute.AspMvcDisplayTemplateAttribute() -> void
+JetBrains.Annotations.AspMvcEditorTemplateAttribute
+JetBrains.Annotations.AspMvcEditorTemplateAttribute.AspMvcEditorTemplateAttribute() -> void
+JetBrains.Annotations.AspMvcMasterAttribute
+JetBrains.Annotations.AspMvcMasterAttribute.AspMvcMasterAttribute() -> void
+JetBrains.Annotations.AspMvcMasterLocationFormatAttribute
+JetBrains.Annotations.AspMvcModelTypeAttribute
+JetBrains.Annotations.AspMvcModelTypeAttribute.AspMvcModelTypeAttribute() -> void
+JetBrains.Annotations.AspMvcPartialViewAttribute
+JetBrains.Annotations.AspMvcPartialViewAttribute.AspMvcPartialViewAttribute() -> void
+JetBrains.Annotations.AspMvcPartialViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcSuppressViewErrorAttribute
+JetBrains.Annotations.AspMvcSuppressViewErrorAttribute.AspMvcSuppressViewErrorAttribute() -> void
+JetBrains.Annotations.AspMvcTemplateAttribute
+JetBrains.Annotations.AspMvcTemplateAttribute.AspMvcTemplateAttribute() -> void
+JetBrains.Annotations.AspMvcViewAttribute
+JetBrains.Annotations.AspMvcViewAttribute.AspMvcViewAttribute() -> void
+JetBrains.Annotations.AspMvcViewComponentAttribute
+JetBrains.Annotations.AspMvcViewComponentAttribute.AspMvcViewComponentAttribute() -> void
+JetBrains.Annotations.AspMvcViewComponentViewAttribute
+JetBrains.Annotations.AspMvcViewComponentViewAttribute.AspMvcViewComponentViewAttribute() -> void
+JetBrains.Annotations.AspMvcViewComponentViewLocationFormatAttribute
+JetBrains.Annotations.AspMvcViewLocationFormatAttribute
+JetBrains.Annotations.AspRequiredAttributeAttribute
+JetBrains.Annotations.AspRouteConventionAttribute
+JetBrains.Annotations.AspRouteConventionAttribute.AspRouteConventionAttribute() -> void
+JetBrains.Annotations.AspRouteOrderAttribute
+JetBrains.Annotations.AspRouteOrderAttribute.AspRouteOrderAttribute() -> void
+JetBrains.Annotations.AspRouteValuesConstraintsAttribute
+JetBrains.Annotations.AspRouteValuesConstraintsAttribute.AspRouteValuesConstraintsAttribute() -> void
+JetBrains.Annotations.AspRouteVerbsAttribute
+JetBrains.Annotations.AspRouteVerbsAttribute.AspRouteVerbsAttribute() -> void
+JetBrains.Annotations.AspTypePropertyAttribute
+JetBrains.Annotations.AspTypePropertyAttribute.AspTypePropertyAttribute(bool createConstructorReferences) -> void
+JetBrains.Annotations.AspTypePropertyAttribute.CreateConstructorReferences.get -> bool
+JetBrains.Annotations.AssertionConditionAttribute
+JetBrains.Annotations.AssertionConditionAttribute.AssertionConditionAttribute(JetBrains.Annotations.AssertionConditionType conditionType) -> void
+JetBrains.Annotations.AssertionConditionAttribute.ConditionType.get -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType.IS_FALSE = 1 -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType.IS_NOT_NULL = 3 -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType.IS_NULL = 2 -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionConditionType.IS_TRUE = 0 -> JetBrains.Annotations.AssertionConditionType
+JetBrains.Annotations.AssertionMethodAttribute
+JetBrains.Annotations.AssertionMethodAttribute.AssertionMethodAttribute() -> void
+JetBrains.Annotations.BaseTypeRequiredAttribute
+JetBrains.Annotations.CanBeNullAttribute
+JetBrains.Annotations.CanBeNullAttribute.CanBeNullAttribute() -> void
+JetBrains.Annotations.CannotApplyEqualityOperatorAttribute
+JetBrains.Annotations.CannotApplyEqualityOperatorAttribute.CannotApplyEqualityOperatorAttribute() -> void
+JetBrains.Annotations.CodeTemplateAttribute
+JetBrains.Annotations.CodeTemplateAttribute.FormatAfterReplace.get -> bool
+JetBrains.Annotations.CodeTemplateAttribute.FormatAfterReplace.set -> void
+JetBrains.Annotations.CodeTemplateAttribute.MatchSimilarConstructs.get -> bool
+JetBrains.Annotations.CodeTemplateAttribute.MatchSimilarConstructs.set -> void
+JetBrains.Annotations.CodeTemplateAttribute.ShortenReferences.get -> bool
+JetBrains.Annotations.CodeTemplateAttribute.ShortenReferences.set -> void
+JetBrains.Annotations.CollectionAccessAttribute
+JetBrains.Annotations.CollectionAccessAttribute.CollectionAccessAttribute(JetBrains.Annotations.CollectionAccessType collectionAccessType) -> void
+JetBrains.Annotations.CollectionAccessAttribute.CollectionAccessType.get -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType.ModifyExistingContent = 2 -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType.None = 0 -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType.Read = 1 -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.CollectionAccessType.UpdatedContent = 6 -> JetBrains.Annotations.CollectionAccessType
+JetBrains.Annotations.ContractAnnotationAttribute
+JetBrains.Annotations.ContractAnnotationAttribute.ForceFullStates.get -> bool
+JetBrains.Annotations.CqrsCommandAttribute
+JetBrains.Annotations.CqrsCommandAttribute.CqrsCommandAttribute() -> void
+JetBrains.Annotations.CqrsCommandHandlerAttribute
+JetBrains.Annotations.CqrsCommandHandlerAttribute.CqrsCommandHandlerAttribute() -> void
+JetBrains.Annotations.CqrsExcludeFromAnalysisAttribute
+JetBrains.Annotations.CqrsExcludeFromAnalysisAttribute.CqrsExcludeFromAnalysisAttribute() -> void
+JetBrains.Annotations.CqrsQueryAttribute
+JetBrains.Annotations.CqrsQueryAttribute.CqrsQueryAttribute() -> void
+JetBrains.Annotations.CqrsQueryHandlerAttribute
+JetBrains.Annotations.CqrsQueryHandlerAttribute.CqrsQueryHandlerAttribute() -> void
+JetBrains.Annotations.DebuggerGlobalWatchAttribute
+JetBrains.Annotations.DebuggerGlobalWatchAttribute.DebuggerGlobalWatchAttribute() -> void
+JetBrains.Annotations.DefaultEqualityUsageAttribute
+JetBrains.Annotations.DefaultEqualityUsageAttribute.DefaultEqualityUsageAttribute() -> void
+JetBrains.Annotations.HandlesResourceDisposalAttribute
+JetBrains.Annotations.HandlesResourceDisposalAttribute.HandlesResourceDisposalAttribute() -> void
+JetBrains.Annotations.HtmlAttributeValueAttribute
+JetBrains.Annotations.HtmlElementAttributesAttribute
+JetBrains.Annotations.HtmlElementAttributesAttribute.HtmlElementAttributesAttribute() -> void
+JetBrains.Annotations.IgnoreSpellingAndGrammarErrorsAttribute
+JetBrains.Annotations.IgnoreSpellingAndGrammarErrorsAttribute.IgnoreSpellingAndGrammarErrorsAttribute() -> void
+JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.Access = 1 -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.Assign = 2 -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.Default = JetBrains.Annotations.ImplicitUseKindFlags.Access | JetBrains.Annotations.ImplicitUseKindFlags.Assign | JetBrains.Annotations.ImplicitUseKindFlags.InstantiatedWithFixedConstructorSignature -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.InstantiatedNoFixedConstructorSignature = 8 -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseKindFlags.InstantiatedWithFixedConstructorSignature = 4 -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.Default = 1 -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.Itself = 1 -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.Members = 2 -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.WithInheritors = 4 -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.ImplicitUseTargetFlags.WithMembers = JetBrains.Annotations.ImplicitUseTargetFlags.Default | JetBrains.Annotations.ImplicitUseTargetFlags.Members -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.CSS = 0 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.HTML = 1 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.JAVASCRIPT = 2 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.JSON = 3 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InjectedLanguage.XML = 4 -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.InstantHandleAttribute
+JetBrains.Annotations.InstantHandleAttribute.InstantHandleAttribute() -> void
+JetBrains.Annotations.InstantHandleAttribute.RequireAwait.get -> bool
+JetBrains.Annotations.InstantHandleAttribute.RequireAwait.set -> void
+JetBrains.Annotations.InvokerParameterNameAttribute
+JetBrains.Annotations.InvokerParameterNameAttribute.InvokerParameterNameAttribute() -> void
+JetBrains.Annotations.ItemCanBeNullAttribute
+JetBrains.Annotations.ItemCanBeNullAttribute.ItemCanBeNullAttribute() -> void
+JetBrains.Annotations.ItemNotNullAttribute
+JetBrains.Annotations.ItemNotNullAttribute.ItemNotNullAttribute() -> void
+JetBrains.Annotations.LanguageInjectionAttribute
+JetBrains.Annotations.LanguageInjectionAttribute.InjectedLanguage.get -> JetBrains.Annotations.InjectedLanguage
+JetBrains.Annotations.LanguageInjectionAttribute.LanguageInjectionAttribute(JetBrains.Annotations.InjectedLanguage injectedLanguage) -> void
+JetBrains.Annotations.LinqTunnelAttribute
+JetBrains.Annotations.LinqTunnelAttribute.LinqTunnelAttribute() -> void
+JetBrains.Annotations.LocalizationRequiredAttribute
+JetBrains.Annotations.LocalizationRequiredAttribute.LocalizationRequiredAttribute() -> void
+JetBrains.Annotations.LocalizationRequiredAttribute.LocalizationRequiredAttribute(bool required) -> void
+JetBrains.Annotations.LocalizationRequiredAttribute.Required.get -> bool
+JetBrains.Annotations.MacroAttribute
+JetBrains.Annotations.MacroAttribute.Editable.get -> int
+JetBrains.Annotations.MacroAttribute.Editable.set -> void
+JetBrains.Annotations.MacroAttribute.MacroAttribute() -> void
+JetBrains.Annotations.MeansImplicitUseAttribute
+JetBrains.Annotations.MeansImplicitUseAttribute.MeansImplicitUseAttribute() -> void
+JetBrains.Annotations.MeansImplicitUseAttribute.MeansImplicitUseAttribute(JetBrains.Annotations.ImplicitUseKindFlags useKindFlags) -> void
+JetBrains.Annotations.MeansImplicitUseAttribute.MeansImplicitUseAttribute(JetBrains.Annotations.ImplicitUseKindFlags useKindFlags, JetBrains.Annotations.ImplicitUseTargetFlags targetFlags) -> void
+JetBrains.Annotations.MeansImplicitUseAttribute.MeansImplicitUseAttribute(JetBrains.Annotations.ImplicitUseTargetFlags targetFlags) -> void
+JetBrains.Annotations.MeansImplicitUseAttribute.TargetFlags.get -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.MeansImplicitUseAttribute.UseKindFlags.get -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.MeansTestSubjectAttribute
+JetBrains.Annotations.MeansTestSubjectAttribute.MeansTestSubjectAttribute() -> void
+JetBrains.Annotations.MustDisposeResourceAttribute
+JetBrains.Annotations.MustDisposeResourceAttribute.MustDisposeResourceAttribute() -> void
+JetBrains.Annotations.MustDisposeResourceAttribute.MustDisposeResourceAttribute(bool value) -> void
+JetBrains.Annotations.MustDisposeResourceAttribute.Value.get -> bool
+JetBrains.Annotations.MustUseReturnValueAttribute
+JetBrains.Annotations.MustUseReturnValueAttribute.IsFluentBuilderMethod.get -> bool
+JetBrains.Annotations.MustUseReturnValueAttribute.IsFluentBuilderMethod.set -> void
+JetBrains.Annotations.MustUseReturnValueAttribute.MustUseReturnValueAttribute() -> void
+JetBrains.Annotations.NoEnumerationAttribute
+JetBrains.Annotations.NoEnumerationAttribute.NoEnumerationAttribute() -> void
+JetBrains.Annotations.NonNegativeValueAttribute
+JetBrains.Annotations.NonNegativeValueAttribute.NonNegativeValueAttribute() -> void
+JetBrains.Annotations.NoReorderAttribute
+JetBrains.Annotations.NoReorderAttribute.NoReorderAttribute() -> void
+JetBrains.Annotations.NotifyPropertyChangedInvocatorAttribute
+JetBrains.Annotations.NotifyPropertyChangedInvocatorAttribute.NotifyPropertyChangedInvocatorAttribute() -> void
+JetBrains.Annotations.NotNullAttribute
+JetBrains.Annotations.NotNullAttribute.NotNullAttribute() -> void
+JetBrains.Annotations.PathReferenceAttribute
+JetBrains.Annotations.PathReferenceAttribute.PathReferenceAttribute() -> void
+JetBrains.Annotations.ProvidesContextAttribute
+JetBrains.Annotations.ProvidesContextAttribute.ProvidesContextAttribute() -> void
+JetBrains.Annotations.PublicAPIAttribute
+JetBrains.Annotations.PublicAPIAttribute.PublicAPIAttribute() -> void
+JetBrains.Annotations.PureAttribute
+JetBrains.Annotations.PureAttribute.PureAttribute() -> void
+JetBrains.Annotations.RazorDirectiveAttribute
+JetBrains.Annotations.RazorHelperCommonAttribute
+JetBrains.Annotations.RazorHelperCommonAttribute.RazorHelperCommonAttribute() -> void
+JetBrains.Annotations.RazorImportNamespaceAttribute
+JetBrains.Annotations.RazorInjectionAttribute
+JetBrains.Annotations.RazorLayoutAttribute
+JetBrains.Annotations.RazorLayoutAttribute.RazorLayoutAttribute() -> void
+JetBrains.Annotations.RazorPageBaseTypeAttribute
+JetBrains.Annotations.RazorSectionAttribute
+JetBrains.Annotations.RazorSectionAttribute.RazorSectionAttribute() -> void
+JetBrains.Annotations.RazorWriteLiteralMethodAttribute
+JetBrains.Annotations.RazorWriteLiteralMethodAttribute.RazorWriteLiteralMethodAttribute() -> void
+JetBrains.Annotations.RazorWriteMethodAttribute
+JetBrains.Annotations.RazorWriteMethodAttribute.RazorWriteMethodAttribute() -> void
+JetBrains.Annotations.RazorWriteMethodParameterAttribute
+JetBrains.Annotations.RazorWriteMethodParameterAttribute.RazorWriteMethodParameterAttribute() -> void
+JetBrains.Annotations.RegexPatternAttribute
+JetBrains.Annotations.RegexPatternAttribute.RegexPatternAttribute() -> void
+JetBrains.Annotations.RequireStaticDelegateAttribute
+JetBrains.Annotations.RequireStaticDelegateAttribute.IsError.get -> bool
+JetBrains.Annotations.RequireStaticDelegateAttribute.IsError.set -> void
+JetBrains.Annotations.RequireStaticDelegateAttribute.RequireStaticDelegateAttribute() -> void
+JetBrains.Annotations.RouteParameterConstraintAttribute
+JetBrains.Annotations.RouteTemplateAttribute
+JetBrains.Annotations.RouteTemplateAttribute.RouteTemplateAttribute() -> void
+JetBrains.Annotations.SourceTemplateAttribute
+JetBrains.Annotations.SourceTemplateAttribute.SourceTemplateAttribute() -> void
+JetBrains.Annotations.SourceTemplateAttribute.Target.get -> JetBrains.Annotations.SourceTemplateTargetExpression
+JetBrains.Annotations.SourceTemplateAttribute.Target.set -> void
+JetBrains.Annotations.SourceTemplateTargetExpression
+JetBrains.Annotations.SourceTemplateTargetExpression.Inner = 0 -> JetBrains.Annotations.SourceTemplateTargetExpression
+JetBrains.Annotations.SourceTemplateTargetExpression.Outer = 1 -> JetBrains.Annotations.SourceTemplateTargetExpression
+JetBrains.Annotations.StringFormatMethodAttribute
+JetBrains.Annotations.StructuredMessageTemplateAttribute
+JetBrains.Annotations.StructuredMessageTemplateAttribute.StructuredMessageTemplateAttribute() -> void
+JetBrains.Annotations.TerminatesProgramAttribute
+JetBrains.Annotations.TerminatesProgramAttribute.TerminatesProgramAttribute() -> void
+JetBrains.Annotations.TestSubjectAttribute
+JetBrains.Annotations.UriStringAttribute
+JetBrains.Annotations.UriStringAttribute.UriStringAttribute() -> void
+JetBrains.Annotations.UsedImplicitlyAttribute
+JetBrains.Annotations.UsedImplicitlyAttribute.TargetFlags.get -> JetBrains.Annotations.ImplicitUseTargetFlags
+JetBrains.Annotations.UsedImplicitlyAttribute.UsedImplicitlyAttribute() -> void
+JetBrains.Annotations.UsedImplicitlyAttribute.UsedImplicitlyAttribute(JetBrains.Annotations.ImplicitUseKindFlags useKindFlags) -> void
+JetBrains.Annotations.UsedImplicitlyAttribute.UsedImplicitlyAttribute(JetBrains.Annotations.ImplicitUseKindFlags useKindFlags, JetBrains.Annotations.ImplicitUseTargetFlags targetFlags) -> void
+JetBrains.Annotations.UsedImplicitlyAttribute.UsedImplicitlyAttribute(JetBrains.Annotations.ImplicitUseTargetFlags targetFlags) -> void
+JetBrains.Annotations.UsedImplicitlyAttribute.UseKindFlags.get -> JetBrains.Annotations.ImplicitUseKindFlags
+JetBrains.Annotations.ValueProviderAttribute
+JetBrains.Annotations.ValueRangeAttribute
+JetBrains.Annotations.ValueRangeAttribute.ValueRangeAttribute(long from, long to) -> void
+JetBrains.Annotations.ValueRangeAttribute.ValueRangeAttribute(long value) -> void
+JetBrains.Annotations.ValueRangeAttribute.ValueRangeAttribute(ulong from, ulong to) -> void
+JetBrains.Annotations.ValueRangeAttribute.ValueRangeAttribute(ulong value) -> void
+JetBrains.Annotations.XamlItemBindingOfItemsControlAttribute
+JetBrains.Annotations.XamlItemBindingOfItemsControlAttribute.XamlItemBindingOfItemsControlAttribute() -> void
+JetBrains.Annotations.XamlItemsControlAttribute
+JetBrains.Annotations.XamlItemsControlAttribute.XamlItemsControlAttribute() -> void
+JetBrains.Annotations.XamlItemStyleOfItemsControlAttribute
+JetBrains.Annotations.XamlItemStyleOfItemsControlAttribute.XamlItemStyleOfItemsControlAttribute() -> void
+JetBrains.Annotations.XamlOneWayBindingModeByDefaultAttribute
+JetBrains.Annotations.XamlOneWayBindingModeByDefaultAttribute.XamlOneWayBindingModeByDefaultAttribute() -> void
+JetBrains.Annotations.XamlTwoWayBindingModeByDefaultAttribute
+JetBrains.Annotations.XamlTwoWayBindingModeByDefaultAttribute.XamlTwoWayBindingModeByDefaultAttribute() -> void
+Microsoft.CodeAnalysis.EmbeddedAttribute
+Microsoft.CodeAnalysis.EmbeddedAttribute.EmbeddedAttribute() -> void
+Optionary.Build.Tasks.ApplicationSchemaBuilder
+Optionary.Build.Tasks.ApplicationSchemaBuilder.ApplicationSchemaBuilder(bool strict, Optionary.Build.Tasks.DefinitionRegistry! definitions) -> void
+Optionary.Build.Tasks.ApplicationSchemaBuilder.Build(Optionary.Build.Tasks.SectionNode! root) -> System.Text.Json.Nodes.JsonObject!
+Optionary.Build.Tasks.ApplicationSchemaBuilder.BuildDefinitions() -> System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<string!, System.Text.Json.Nodes.JsonNode?>>!
+Optionary.Build.Tasks.AssemblyMetadataReader
+Optionary.Build.Tasks.CaseInsensitivePattern
+Optionary.Build.Tasks.CaseInsensitivePattern.NameLookup
+Optionary.Build.Tasks.CaseInsensitivePattern.NameLookup.Find(string! pattern) -> string?
+Optionary.Build.Tasks.CaseInsensitivePattern.NameLookup.NameLookup(System.Collections.Generic.IReadOnlyList<string!>! names) -> void
+Optionary.Build.Tasks.ConfigurationSchemaDocument
+Optionary.Build.Tasks.ConfigurationSchemaFragment
+Optionary.Build.Tasks.ConfigurationSchemaFragment.Json.get -> string!
+Optionary.Build.Tasks.ConfigurationSchemaFragment.Path.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Optionary.Build.Tasks.ConfigurationSchemaFragment.Schema.get -> System.Text.Json.Nodes.JsonNode!
+Optionary.Build.Tasks.ConfigurationSchemaFragment.Source.get -> string!
+Optionary.Build.Tasks.ConfigurationSchemaFragments
+Optionary.Build.Tasks.DefinitionRegistry
+Optionary.Build.Tasks.DefinitionRegistry.AddLocation(System.Collections.Generic.IReadOnlyList<string!>! path, System.Text.Json.Nodes.JsonNode! schema) -> string!
+Optionary.Build.Tasks.DefinitionRegistry.DefinitionRegistry() -> void
+Optionary.Build.Tasks.DefinitionRegistry.Definitions.get -> System.Collections.Generic.IEnumerable<Optionary.Build.Tasks.HoistedDefinition!>!
+Optionary.Build.Tasks.DefinitionRegistry.Locations.get -> System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<string!, System.Text.Json.Nodes.JsonNode!>>!
+Optionary.Build.Tasks.DefinitionRegistry.Reachable(System.Collections.Generic.IEnumerable<System.Text.Json.Nodes.JsonNode!>! nodes) -> System.Collections.Generic.IReadOnlyCollection<Optionary.Build.Tasks.HoistedDefinition!>!
+Optionary.Build.Tasks.DefinitionRegistry.Resolve(System.Text.Json.Nodes.JsonNode? node) -> Optionary.Build.Tasks.HoistedDefinition?
+Optionary.Build.Tasks.DefinitionRegistry.Root(Optionary.Build.Tasks.ConfigurationSchemaFragment! fragment, System.Collections.Generic.IReadOnlyList<string!>! sectionPath) -> System.Text.Json.Nodes.JsonNode!
+Optionary.Build.Tasks.EditorSettingsMappings
+Optionary.Build.Tasks.EditorSettingsMappings.EditorSettingsMappings(string! schemaUrl, string! jsonFileMatch, System.Collections.Generic.IReadOnlyList<string!>! yamlGlobs, string! tomlPattern) -> void
+Optionary.Build.Tasks.EditorSettingsMappings.JsonFileMatch.get -> string!
+Optionary.Build.Tasks.EditorSettingsMappings.SchemaUrl.get -> string!
+Optionary.Build.Tasks.EditorSettingsMappings.TomlPattern.get -> string!
+Optionary.Build.Tasks.EditorSettingsMappings.ToSnippet() -> string!
+Optionary.Build.Tasks.EditorSettingsMappings.YamlGlobs.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Optionary.Build.Tasks.EditorSettingsResult
+Optionary.Build.Tasks.EditorSettingsResult.Content.get -> byte[]!
+Optionary.Build.Tasks.EditorSettingsResult.EditorSettingsResult() -> void
+Optionary.Build.Tasks.EditorSettingsResult.EditorSettingsResult(Optionary.Build.Tasks.EditorSettingsStatus status, byte[]! content, string! reason) -> void
+Optionary.Build.Tasks.EditorSettingsResult.Reason.get -> string!
+Optionary.Build.Tasks.EditorSettingsResult.Status.get -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsScaffold
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.EditorSettingsScaffoldOutcome() -> void
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.EditorSettingsScaffoldOutcome(string! settingsFile, Optionary.Build.Tasks.EditorSettingsMappings? mappings, Optionary.Build.Tasks.EditorSettingsStatus status, string? warning) -> void
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.Mappings.get -> Optionary.Build.Tasks.EditorSettingsMappings?
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.SettingsFile.get -> string!
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.Status.get -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.Warning.get -> string?
+Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsStatus.Unchanged = 0 -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsStatus.Unsafe = 2 -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsStatus.Updated = 1 -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.HoistedDefinition
+Optionary.Build.Tasks.HoistedDefinition.HoistedDefinition(string! name, string! originalName, System.Collections.Generic.IReadOnlyList<string!>! sectionPath, System.Text.Json.Nodes.JsonNode! schema) -> void
+Optionary.Build.Tasks.HoistedDefinition.Name.get -> string!
+Optionary.Build.Tasks.HoistedDefinition.Open.get -> bool
+Optionary.Build.Tasks.HoistedDefinition.Open.set -> void
+Optionary.Build.Tasks.HoistedDefinition.OriginalName.get -> string!
+Optionary.Build.Tasks.HoistedDefinition.Schema.get -> System.Text.Json.Nodes.JsonNode!
+Optionary.Build.Tasks.HoistedDefinition.SectionPath.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Optionary.Build.Tasks.JsoncArray
+Optionary.Build.Tasks.JsoncArray.Items.get -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.JsoncNode!>!
+Optionary.Build.Tasks.JsoncArray.JsoncArray(int start, int end, System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.JsoncNode!>! items, int trailingCommaEnd) -> void
+Optionary.Build.Tasks.JsoncArray.TrailingCommaEnd.get -> int
+Optionary.Build.Tasks.JsoncDocument
+Optionary.Build.Tasks.JsoncDocument.JsoncDocument(string! text, Optionary.Build.Tasks.JsoncNode? root) -> void
+Optionary.Build.Tasks.JsoncDocument.Root.get -> Optionary.Build.Tasks.JsoncNode?
+Optionary.Build.Tasks.JsoncDocument.Text.get -> string!
+Optionary.Build.Tasks.JsoncLiteral
+Optionary.Build.Tasks.JsoncLiteral.JsoncLiteral(int start, int end) -> void
+Optionary.Build.Tasks.JsoncMember
+Optionary.Build.Tasks.JsoncMember.JsoncMember(string! name, int nameStart, Optionary.Build.Tasks.JsoncNode! value) -> void
+Optionary.Build.Tasks.JsoncMember.Name.get -> string!
+Optionary.Build.Tasks.JsoncMember.NameStart.get -> int
+Optionary.Build.Tasks.JsoncMember.Value.get -> Optionary.Build.Tasks.JsoncNode!
+Optionary.Build.Tasks.JsoncNode
+Optionary.Build.Tasks.JsoncNode.End.get -> int
+Optionary.Build.Tasks.JsoncNode.JsoncNode(int start, int end) -> void
+Optionary.Build.Tasks.JsoncNode.Start.get -> int
+Optionary.Build.Tasks.JsoncObject
+Optionary.Build.Tasks.JsoncObject.JsoncObject(int start, int end, System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.JsoncMember!>! members, int trailingCommaEnd) -> void
+Optionary.Build.Tasks.JsoncObject.Members.get -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.JsoncMember!>!
+Optionary.Build.Tasks.JsoncObject.TrailingCommaEnd.get -> int
+Optionary.Build.Tasks.JsoncParser
+Optionary.Build.Tasks.JsoncString
+Optionary.Build.Tasks.JsoncString.JsoncString(int start, int end, string! value) -> void
+Optionary.Build.Tasks.JsoncString.Value.get -> string!
+Optionary.Build.Tasks.SchemaStoreAppSettings
+Optionary.Build.Tasks.SectionNode
+Optionary.Build.Tasks.SectionNode.Children.get -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.SectionNode!>!
+Optionary.Build.Tasks.SectionNode.Fragments.get -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.ConfigurationSchemaFragment!>!
+Optionary.Build.Tasks.SectionNode.Name.get -> string!
+Optionary.Build.Tasks.VsCodeSettingsEditor
+static Optionary.Build.Tasks.AssemblyMetadataReader.Read(string! path, string! keyPrefix) -> System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<string!, string?>>!
+static Optionary.Build.Tasks.CaseInsensitivePattern.For(string! name) -> string!
+static Optionary.Build.Tasks.CaseInsensitivePattern.For(System.Collections.Generic.IEnumerable<string!>! names) -> string!
+static Optionary.Build.Tasks.ConfigurationSchemaDocument.CreateApplicationSchema(System.Collections.Generic.IEnumerable<Optionary.Build.Tasks.ConfigurationSchemaFragment!>! fragments, bool strict, bool includeSchemaStore) -> System.Text.Json.Nodes.JsonObject!
+static Optionary.Build.Tasks.ConfigurationSchemaDocument.CreateLibrarySchema(System.Collections.Generic.IEnumerable<Optionary.Build.Tasks.ConfigurationSchemaFragment!>! fragments) -> System.Text.Json.Nodes.JsonObject?
+static Optionary.Build.Tasks.ConfigurationSchemaDocument.Serialize(System.Text.Json.Nodes.JsonNode! document) -> string!
+static Optionary.Build.Tasks.ConfigurationSchemaDocument.Write(string! path, string! content) -> bool
+static Optionary.Build.Tasks.ConfigurationSchemaFragment.TryParse(string! key, string? value, string! source, out string? problem) -> Optionary.Build.Tasks.ConfigurationSchemaFragment?
+static Optionary.Build.Tasks.ConfigurationSchemaFragments.Read(System.Collections.Generic.IEnumerable<string!>! assemblyPaths, System.Action<string!>! log) -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.ConfigurationSchemaFragment!>!
+static Optionary.Build.Tasks.EditorSettingsMappings.NormalizePath(string! path) -> string!
+static Optionary.Build.Tasks.EditorSettingsMappings.RelativePath(string! from, string! to) -> string?
+static Optionary.Build.Tasks.EditorSettingsMappings.TryCreate(string! settingsDirectory, string! projectDirectory, string! schemaFile, out Optionary.Build.Tasks.EditorSettingsMappings? mappings, out string! error) -> bool
+static Optionary.Build.Tasks.EditorSettingsScaffold.FindRepositoryRoot(string! directory) -> string?
+static Optionary.Build.Tasks.EditorSettingsScaffold.Run(string! projectDirectory, string! schemaFile, string! settingsDirectory) -> Optionary.Build.Tasks.EditorSettingsScaffoldOutcome
+static Optionary.Build.Tasks.JsoncParser.Parse(string! text) -> Optionary.Build.Tasks.JsoncDocument!
+static Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.Escape(string! value) -> string!
+static Optionary.Build.Tasks.SchemaStoreAppSettings.Load() -> System.Text.Json.Nodes.JsonObject!
+static Optionary.Build.Tasks.SectionNode.CreateTree(System.Collections.Generic.IEnumerable<Optionary.Build.Tasks.ConfigurationSchemaFragment!>! fragments) -> Optionary.Build.Tasks.SectionNode!
+static Optionary.Build.Tasks.VsCodeSettingsEditor.Apply(byte[]? original, Optionary.Build.Tasks.EditorSettingsMappings! mappings) -> Optionary.Build.Tasks.EditorSettingsResult
+static Optionary.Build.Tasks.VsCodeSettingsEditor.RenderDocument(Optionary.Build.Tasks.EditorSettingsMappings! mappings, string! newLine, string! indentUnit) -> string!
+~JetBrains.Annotations.AspAttributeRoutingAttribute.HttpVerb.get -> string
+~JetBrains.Annotations.AspAttributeRoutingAttribute.HttpVerb.set -> void
+~JetBrains.Annotations.AspChildControlTypeAttribute.AspChildControlTypeAttribute(string tagName, System.Type controlType) -> void
+~JetBrains.Annotations.AspChildControlTypeAttribute.ControlType.get -> System.Type
+~JetBrains.Annotations.AspChildControlTypeAttribute.TagName.get -> string
+~JetBrains.Annotations.AspMinimalApiDeclarationAttribute.HttpVerb.get -> string
+~JetBrains.Annotations.AspMinimalApiDeclarationAttribute.HttpVerb.set -> void
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.BodyType.get -> System.Type
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.BodyType.set -> void
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.HttpVerb.get -> string
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.HttpVerb.set -> void
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.QueryParameters.get -> string
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.QueryParameters.set -> void
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.RouteTemplate.get -> string
+~JetBrains.Annotations.AspMinimalApiImplicitEndpointDeclarationAttribute.RouteTemplate.set -> void
+~JetBrains.Annotations.AspMvcActionAttribute.AnonymousProperty.get -> string
+~JetBrains.Annotations.AspMvcActionAttribute.AspMvcActionAttribute(string anonymousProperty) -> void
+~JetBrains.Annotations.AspMvcAreaAttribute.AnonymousProperty.get -> string
+~JetBrains.Annotations.AspMvcAreaAttribute.AspMvcAreaAttribute(string anonymousProperty) -> void
+~JetBrains.Annotations.AspMvcAreaMasterLocationFormatAttribute.AspMvcAreaMasterLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcAreaMasterLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcAreaPartialViewLocationFormatAttribute.AspMvcAreaPartialViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcAreaPartialViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcAreaViewComponentViewLocationFormatAttribute.AspMvcAreaViewComponentViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcAreaViewComponentViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcAreaViewLocationFormatAttribute.AspMvcAreaViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcAreaViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcControllerAttribute.AnonymousProperty.get -> string
+~JetBrains.Annotations.AspMvcControllerAttribute.AspMvcControllerAttribute(string anonymousProperty) -> void
+~JetBrains.Annotations.AspMvcMasterLocationFormatAttribute.AspMvcMasterLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcMasterLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcPartialViewLocationFormatAttribute.AspMvcPartialViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcPartialViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcViewComponentViewLocationFormatAttribute.AspMvcViewComponentViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcViewComponentViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspMvcViewLocationFormatAttribute.AspMvcViewLocationFormatAttribute(string format) -> void
+~JetBrains.Annotations.AspMvcViewLocationFormatAttribute.Format.get -> string
+~JetBrains.Annotations.AspRequiredAttributeAttribute.AspRequiredAttributeAttribute(string attribute) -> void
+~JetBrains.Annotations.AspRequiredAttributeAttribute.Attribute.get -> string
+~JetBrains.Annotations.AspRouteConventionAttribute.AspRouteConventionAttribute(string predefinedPattern) -> void
+~JetBrains.Annotations.AspRouteConventionAttribute.PredefinedPattern.get -> string
+~JetBrains.Annotations.BaseTypeRequiredAttribute.BaseType.get -> System.Type
+~JetBrains.Annotations.BaseTypeRequiredAttribute.BaseTypeRequiredAttribute(System.Type baseType) -> void
+~JetBrains.Annotations.CodeTemplateAttribute.CodeTemplateAttribute(string searchTemplate) -> void
+~JetBrains.Annotations.CodeTemplateAttribute.Message.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.Message.set -> void
+~JetBrains.Annotations.CodeTemplateAttribute.ReplaceMessage.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.ReplaceMessage.set -> void
+~JetBrains.Annotations.CodeTemplateAttribute.ReplaceTemplate.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.ReplaceTemplate.set -> void
+~JetBrains.Annotations.CodeTemplateAttribute.SearchTemplate.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.SuppressionKey.get -> string
+~JetBrains.Annotations.CodeTemplateAttribute.SuppressionKey.set -> void
+~JetBrains.Annotations.ContractAnnotationAttribute.Contract.get -> string
+~JetBrains.Annotations.ContractAnnotationAttribute.ContractAnnotationAttribute(string contract) -> void
+~JetBrains.Annotations.ContractAnnotationAttribute.ContractAnnotationAttribute(string contract, bool forceFullStates) -> void
+~JetBrains.Annotations.DebuggerGlobalWatchAttribute.Name.get -> string
+~JetBrains.Annotations.DebuggerGlobalWatchAttribute.Name.set -> void
+~JetBrains.Annotations.HtmlAttributeValueAttribute.HtmlAttributeValueAttribute(string name) -> void
+~JetBrains.Annotations.HtmlAttributeValueAttribute.Name.get -> string
+~JetBrains.Annotations.HtmlElementAttributesAttribute.HtmlElementAttributesAttribute(string name) -> void
+~JetBrains.Annotations.HtmlElementAttributesAttribute.Name.get -> string
+~JetBrains.Annotations.LanguageInjectionAttribute.InjectedLanguageName.get -> string
+~JetBrains.Annotations.LanguageInjectionAttribute.LanguageInjectionAttribute(string injectedLanguage) -> void
+~JetBrains.Annotations.LanguageInjectionAttribute.Prefix.get -> string
+~JetBrains.Annotations.LanguageInjectionAttribute.Prefix.set -> void
+~JetBrains.Annotations.LanguageInjectionAttribute.Suffix.get -> string
+~JetBrains.Annotations.LanguageInjectionAttribute.Suffix.set -> void
+~JetBrains.Annotations.MacroAttribute.Expression.get -> string
+~JetBrains.Annotations.MacroAttribute.Expression.set -> void
+~JetBrains.Annotations.MacroAttribute.Target.get -> string
+~JetBrains.Annotations.MacroAttribute.Target.set -> void
+~JetBrains.Annotations.MustUseReturnValueAttribute.Justification.get -> string
+~JetBrains.Annotations.MustUseReturnValueAttribute.MustUseReturnValueAttribute(string justification) -> void
+~JetBrains.Annotations.NotifyPropertyChangedInvocatorAttribute.NotifyPropertyChangedInvocatorAttribute(string parameterName) -> void
+~JetBrains.Annotations.NotifyPropertyChangedInvocatorAttribute.ParameterName.get -> string
+~JetBrains.Annotations.PathReferenceAttribute.BasePath.get -> string
+~JetBrains.Annotations.PathReferenceAttribute.PathReferenceAttribute(string basePath) -> void
+~JetBrains.Annotations.PublicAPIAttribute.Comment.get -> string
+~JetBrains.Annotations.PublicAPIAttribute.PublicAPIAttribute(string comment) -> void
+~JetBrains.Annotations.RazorDirectiveAttribute.Directive.get -> string
+~JetBrains.Annotations.RazorDirectiveAttribute.RazorDirectiveAttribute(string directive) -> void
+~JetBrains.Annotations.RazorImportNamespaceAttribute.Name.get -> string
+~JetBrains.Annotations.RazorImportNamespaceAttribute.RazorImportNamespaceAttribute(string name) -> void
+~JetBrains.Annotations.RazorInjectionAttribute.FieldName.get -> string
+~JetBrains.Annotations.RazorInjectionAttribute.RazorInjectionAttribute(string type, string fieldName) -> void
+~JetBrains.Annotations.RazorInjectionAttribute.Type.get -> string
+~JetBrains.Annotations.RazorPageBaseTypeAttribute.BaseType.get -> string
+~JetBrains.Annotations.RazorPageBaseTypeAttribute.PageName.get -> string
+~JetBrains.Annotations.RazorPageBaseTypeAttribute.RazorPageBaseTypeAttribute(string baseType) -> void
+~JetBrains.Annotations.RazorPageBaseTypeAttribute.RazorPageBaseTypeAttribute(string baseType, string pageName) -> void
+~JetBrains.Annotations.RouteParameterConstraintAttribute.ConstraintName.get -> string
+~JetBrains.Annotations.RouteParameterConstraintAttribute.ProposedType.get -> System.Type
+~JetBrains.Annotations.RouteParameterConstraintAttribute.ProposedType.set -> void
+~JetBrains.Annotations.RouteParameterConstraintAttribute.RouteParameterConstraintAttribute(string constraintName) -> void
+~JetBrains.Annotations.StringFormatMethodAttribute.FormatParameterName.get -> string
+~JetBrains.Annotations.StringFormatMethodAttribute.StringFormatMethodAttribute(string formatParameterName) -> void
+~JetBrains.Annotations.TestSubjectAttribute.Subject.get -> System.Type
+~JetBrains.Annotations.TestSubjectAttribute.TestSubjectAttribute(System.Type subject) -> void
+~JetBrains.Annotations.UriStringAttribute.HttpVerb.get -> string
+~JetBrains.Annotations.UriStringAttribute.UriStringAttribute(string httpVerb) -> void
+~JetBrains.Annotations.UsedImplicitlyAttribute.Reason.get -> string
+~JetBrains.Annotations.UsedImplicitlyAttribute.Reason.set -> void
+~JetBrains.Annotations.ValueProviderAttribute.Name.get -> string
+~JetBrains.Annotations.ValueProviderAttribute.ValueProviderAttribute(string name) -> void
+~JetBrains.Annotations.ValueRangeAttribute.From.get -> object
+~JetBrains.Annotations.ValueRangeAttribute.To.get -> object
