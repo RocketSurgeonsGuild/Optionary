@@ -276,10 +276,6 @@ Microsoft.CodeAnalysis.EmbeddedAttribute
 Microsoft.CodeAnalysis.EmbeddedAttribute.EmbeddedAttribute() -> void
 Optionary.Analyzers.AssemblyInfo
 Optionary.Analyzers.AssemblyInfo.AssemblyInfo() -> void
-Optionary.Analyzers.AssemblyInfo.Attributes
-Optionary.Analyzers.AssemblyInfo.Git
-Optionary.Analyzers.AssemblyInfo.Metadata
-Optionary.Analyzers.AssemblyInfo.Project
 Optionary.Analyzers.AssemblyInfo.Strings
 Optionary.Analyzers.Binding.ArraySpec
 Optionary.Analyzers.Binding.ArraySpec.ArraySpec(Microsoft.CodeAnalysis.ITypeSymbol! type, Optionary.Analyzers.Binding.TypeRef! elementTypeRef) -> void
@@ -875,46 +871,6 @@ virtual Optionary.Analyzers.Binding.SimpleTypeSpec.Equals(Optionary.Analyzers.Bi
 virtual Optionary.Analyzers.Binding.TypeSpec.EqualityContract.get -> System.Type!
 virtual Optionary.Analyzers.Binding.TypeSpec.Equals(Optionary.Analyzers.Binding.TypeSpec? other) -> bool
 virtual Optionary.Analyzers.Binding.TypeSpec.PrintMembers(System.Text.StringBuilder! builder) -> bool
-~const Optionary.Analyzers.AssemblyInfo.Attributes.Company = "Rocket Surgeons Guild" -> string
-~const Optionary.Analyzers.AssemblyInfo.Attributes.Configuration = "Debug" -> string
-~const Optionary.Analyzers.AssemblyInfo.Attributes.Copyright = "Copyright Rocket Surgeons Guild © 2026" -> string
-~const Optionary.Analyzers.AssemblyInfo.Attributes.FileVersion = "1.0.0.0" -> string
-~const Optionary.Analyzers.AssemblyInfo.Attributes.InformationalVersion = "1.0.0+860bc53ad158d42ae9780b870b5831a6e754d267" -> string
-~const Optionary.Analyzers.AssemblyInfo.Attributes.Product = "Optionary.Analyzers" -> string
-~const Optionary.Analyzers.AssemblyInfo.Attributes.Title = "Optionary.Analyzers" -> string
-~const Optionary.Analyzers.AssemblyInfo.Attributes.Version = "1.0.0.0" -> string
-~const Optionary.Analyzers.AssemblyInfo.Git.Branch = "pr120" -> string
-~const Optionary.Analyzers.AssemblyInfo.Git.Commit = "860bc53ad158d42ae9780b870b5831a6e754d267" -> string
-~const Optionary.Analyzers.AssemblyInfo.Git.Root = "/home/runner/work/Optionary/Optionary/" -> string
-~const Optionary.Analyzers.AssemblyInfo.Git.Sha = "860bc53ad" -> string
-~const Optionary.Analyzers.AssemblyInfo.Git.Url = "https://github.com/RocketSurgeonsGuild/Optionary" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.Commit_Before_Sha = "main" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.Commit_Ref_Name = "120/merge" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.Commit_Sha = "860bc53ad158d42ae9780b870b5831a6e754d267" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_Action = "__run_3" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_ActionPath = "" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_ActionRepository = "" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_Actor = "autofix-ci[bot]" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_EventName = "pull_request" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_Job = "lint" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_Owner = "RocketSurgeonsGuild" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_Ref = "refs/pull/120/merge" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_RefName = "120/merge" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_Repository = "RocketSurgeonsGuild/Optionary" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_RunnerArch = "X64" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_RunnerDebug = "" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_RunnerName = "GitHub Actions 1002207105" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_RunnerOS = "Linux" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_Workflow = "autofix.ci" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_WorkflowRef = "RocketSurgeonsGuild/Optionary/.github/workflows/lint.yml@refs/pull/120/merge" -> string
-~const Optionary.Analyzers.AssemblyInfo.Metadata.GitHub_WorkflowSha = "860bc53ad158d42ae9780b870b5831a6e754d267" -> string
-~const Optionary.Analyzers.AssemblyInfo.Project.AssemblyName = "Optionary.Analyzers" -> string
-~const Optionary.Analyzers.AssemblyInfo.Project.RootNamespace = "Optionary.Analyzers" -> string
-~const Optionary.Analyzers.AssemblyInfo.Project.RuntimeIdentifier = "" -> string
-~const Optionary.Analyzers.AssemblyInfo.Project.RuntimeIdentifiers = "" -> string
-~const Optionary.Analyzers.AssemblyInfo.Project.TargetFrameworkIdentifier = ".NETStandard" -> string
-~const Optionary.Analyzers.AssemblyInfo.Project.TargetFrameworkMoniker = ".NETStandard,Version=v2.0" -> string
-~const Optionary.Analyzers.AssemblyInfo.Project.TargetFrameworkVersion = "v2.0" -> string
 ~JetBrains.Annotations.AspAttributeRoutingAttribute.HttpVerb.get -> string
 ~JetBrains.Annotations.AspAttributeRoutingAttribute.HttpVerb.set -> void
 ~JetBrains.Annotations.AspChildControlTypeAttribute.AspChildControlTypeAttribute(string tagName, System.Type controlType) -> void
