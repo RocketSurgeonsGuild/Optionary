@@ -15,6 +15,11 @@
             would pass CI. Keep each target on its own major: mise installs the .NET 10 runtime alongside the SDK for this.
         -->
         <RollForward>Minor</RollForward>
+        <!--
+            Tests keep no PublicAPI.*.txt files, so the public API analyzer would only report RS0016 for every public test member,
+            an error in CI and Release builds (TreatWarningsAsErrors).
+        -->
+        <RocketSurgeryPublicApiAnalyzers>false</RocketSurgeryPublicApiAnalyzers>
     </PropertyGroup>
     <PropertyGroup Condition="$(MSBuildProjectName.StartsWith('Optionary.Analyzers.'))">
         <!--
