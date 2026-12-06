@@ -11,11 +11,10 @@
         <IsPackable>false</IsPackable>
         <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
         <!--
-            The samples aren't part of the tracked public API: drop the RS0016/RS0017 warnings-as-errors inherited from the root
-            and silence the public API analyzer, so they need no PublicAPI.*.txt files.
+            Rocket.Surgery.Sdk sample projects: no PublicAPI/InternalAPI tracking files, and the public API analyzer (RS0016 and
+            friends) is silenced, since the samples aren't part of the tracked API.
         -->
-        <WarningsAsErrors>$(WarningsAsErrors.Replace('RS0016', '').Replace('RS0017', '').Trim(';'))</WarningsAsErrors>
-        <NoWarn>$(NoWarn);RS0016;RS0017;RS0026;RS0027;RS0037;RS0041</NoWarn>
+        <IsSampleProject>true</IsSampleProject>
         <GenerateDocumentationFile>false</GenerateDocumentationFile>
     </PropertyGroup>
 </Project>
