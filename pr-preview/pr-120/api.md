@@ -4,4 +4,4 @@ Browse the C# API reference for every package this repository publishes.
 
 ## Packages
 
-- [Optionary](/Optionary/pr-preview/pr-120/api/optionary.md) -- v0.2.2-pr.36 - 4 types - 13 members - net10.0
+- [Optionary](/Optionary/pr-preview/pr-120/api/optionary.md) -- v0.2.2-pr.37 - 4 types - 13 members - net10.0
