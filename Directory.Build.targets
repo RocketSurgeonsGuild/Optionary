@@ -14,16 +14,6 @@
         <Features>$(Features);runtime-async=on</Features>
     </PropertyGroup>
     <!--
-        Public API tracking (Microsoft.CodeAnalysis.PublicApiAnalyzers, a GlobalPackageReference) is for the shipped packages, which
-        keep PublicAPI.Shipped.txt / PublicAPI.Unshipped.txt beside their project files (src/Directory.Build.targets). Projects that
-        don't pack (tests, the generator, the MSBuild tasks) would otherwise have to list their public types too.
-    -->
-    <Target Name="_RemovePublicApiAnalyzers" BeforeTargets="CoreCompile" Condition="'$(IsPackable)' != 'true'">
-        <ItemGroup>
-            <Analyzer Remove="@(Analyzer)" Condition="'%(Analyzer.NuGetPackageId)' == 'Microsoft.CodeAnalysis.PublicApiAnalyzers'" />
-        </ItemGroup>
-    </Target>
-    <!--
         On CI, skip Verify's sponsor check: the Verify_SponsorshipExemption in Directory.Build.props already settles it. The check calls
         MSBuild on every project reference of each test project's inner build, and each call waits for the node that owns that
         configuration, which holds up test builds behind unrelated compiles (LaunchPad #3203 measured 12,226 s of that waiting).

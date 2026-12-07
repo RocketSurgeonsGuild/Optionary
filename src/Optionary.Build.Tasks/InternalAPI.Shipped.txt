@@ -1,1 +1,121 @@
 #nullable enable
+const Optionary.Build.Tasks.ConfigurationSchemaDocument.Draft = "http://json-schema.org/draft-07/schema#" -> string!
+const Optionary.Build.Tasks.ConfigurationSchemaFragment.DefinitionReferencePrefix = "#/definitions/" -> string!
+const Optionary.Build.Tasks.ConfigurationSchemaFragment.KeyPrefix = "Optionary.Schema." -> string!
+const Optionary.Build.Tasks.ConfigurationSchemaFragment.VersionPrefix = "Optionary.Schema.v1:" -> string!
+const Optionary.Build.Tasks.EditorSettingsMappings.JsonSchemasKey = "json.schemas" -> string!
+const Optionary.Build.Tasks.EditorSettingsMappings.TomlAssociationsKey = "evenBetterToml.schema.associations" -> string!
+const Optionary.Build.Tasks.EditorSettingsMappings.YamlSchemasKey = "yaml.schemas" -> string!
+const Optionary.Build.Tasks.SchemaStoreAppSettings.DefinitionName = "SchemaStoreAppSettings" -> string!
+const Optionary.Build.Tasks.SchemaStoreAppSettings.Reference = "#/definitions/SchemaStoreAppSettings" -> string!
+const Optionary.Build.Tasks.SchemaStoreAppSettings.SourceUrl = "https://json.schemastore.org/appsettings.json" -> string!
+Optionary.Build.Tasks.ApplicationSchemaBuilder
+Optionary.Build.Tasks.ApplicationSchemaBuilder.ApplicationSchemaBuilder(bool strict, Optionary.Build.Tasks.DefinitionRegistry! definitions) -> void
+Optionary.Build.Tasks.ApplicationSchemaBuilder.Build(Optionary.Build.Tasks.SectionNode! root) -> System.Text.Json.Nodes.JsonObject!
+Optionary.Build.Tasks.ApplicationSchemaBuilder.BuildDefinitions() -> System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<string!, System.Text.Json.Nodes.JsonNode?>>!
+Optionary.Build.Tasks.AssemblyMetadataReader
+Optionary.Build.Tasks.CaseInsensitivePattern
+Optionary.Build.Tasks.CaseInsensitivePattern.NameLookup
+Optionary.Build.Tasks.CaseInsensitivePattern.NameLookup.Find(string! pattern) -> string?
+Optionary.Build.Tasks.CaseInsensitivePattern.NameLookup.NameLookup(System.Collections.Generic.IReadOnlyList<string!>! names) -> void
+Optionary.Build.Tasks.ConfigurationSchemaDocument
+Optionary.Build.Tasks.ConfigurationSchemaFragment
+Optionary.Build.Tasks.ConfigurationSchemaFragment.Json.get -> string!
+Optionary.Build.Tasks.ConfigurationSchemaFragment.Path.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Optionary.Build.Tasks.ConfigurationSchemaFragment.Schema.get -> System.Text.Json.Nodes.JsonNode!
+Optionary.Build.Tasks.ConfigurationSchemaFragment.Source.get -> string!
+Optionary.Build.Tasks.ConfigurationSchemaFragments
+Optionary.Build.Tasks.DefinitionRegistry
+Optionary.Build.Tasks.DefinitionRegistry.AddLocation(System.Collections.Generic.IReadOnlyList<string!>! path, System.Text.Json.Nodes.JsonNode! schema) -> string!
+Optionary.Build.Tasks.DefinitionRegistry.DefinitionRegistry() -> void
+Optionary.Build.Tasks.DefinitionRegistry.Definitions.get -> System.Collections.Generic.IEnumerable<Optionary.Build.Tasks.HoistedDefinition!>!
+Optionary.Build.Tasks.DefinitionRegistry.Locations.get -> System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<string!, System.Text.Json.Nodes.JsonNode!>>!
+Optionary.Build.Tasks.DefinitionRegistry.Reachable(System.Collections.Generic.IEnumerable<System.Text.Json.Nodes.JsonNode!>! nodes) -> System.Collections.Generic.IReadOnlyCollection<Optionary.Build.Tasks.HoistedDefinition!>!
+Optionary.Build.Tasks.DefinitionRegistry.Resolve(System.Text.Json.Nodes.JsonNode? node) -> Optionary.Build.Tasks.HoistedDefinition?
+Optionary.Build.Tasks.DefinitionRegistry.Root(Optionary.Build.Tasks.ConfigurationSchemaFragment! fragment, System.Collections.Generic.IReadOnlyList<string!>! sectionPath) -> System.Text.Json.Nodes.JsonNode!
+Optionary.Build.Tasks.EditorSettingsMappings
+Optionary.Build.Tasks.EditorSettingsMappings.EditorSettingsMappings(string! schemaUrl, string! jsonFileMatch, System.Collections.Generic.IReadOnlyList<string!>! yamlGlobs, string! tomlPattern) -> void
+Optionary.Build.Tasks.EditorSettingsMappings.JsonFileMatch.get -> string!
+Optionary.Build.Tasks.EditorSettingsMappings.SchemaUrl.get -> string!
+Optionary.Build.Tasks.EditorSettingsMappings.TomlPattern.get -> string!
+Optionary.Build.Tasks.EditorSettingsMappings.ToSnippet() -> string!
+Optionary.Build.Tasks.EditorSettingsMappings.YamlGlobs.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Optionary.Build.Tasks.EditorSettingsResult
+Optionary.Build.Tasks.EditorSettingsResult.Content.get -> byte[]!
+Optionary.Build.Tasks.EditorSettingsResult.EditorSettingsResult() -> void
+Optionary.Build.Tasks.EditorSettingsResult.EditorSettingsResult(Optionary.Build.Tasks.EditorSettingsStatus status, byte[]! content, string! reason) -> void
+Optionary.Build.Tasks.EditorSettingsResult.Reason.get -> string!
+Optionary.Build.Tasks.EditorSettingsResult.Status.get -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsScaffold
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.EditorSettingsScaffoldOutcome() -> void
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.EditorSettingsScaffoldOutcome(string! settingsFile, Optionary.Build.Tasks.EditorSettingsMappings? mappings, Optionary.Build.Tasks.EditorSettingsStatus status, string? warning) -> void
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.Mappings.get -> Optionary.Build.Tasks.EditorSettingsMappings?
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.SettingsFile.get -> string!
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.Status.get -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsScaffoldOutcome.Warning.get -> string?
+Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsStatus.Unchanged = 0 -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsStatus.Unsafe = 2 -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.EditorSettingsStatus.Updated = 1 -> Optionary.Build.Tasks.EditorSettingsStatus
+Optionary.Build.Tasks.HoistedDefinition
+Optionary.Build.Tasks.HoistedDefinition.HoistedDefinition(string! name, string! originalName, System.Collections.Generic.IReadOnlyList<string!>! sectionPath, System.Text.Json.Nodes.JsonNode! schema) -> void
+Optionary.Build.Tasks.HoistedDefinition.Name.get -> string!
+Optionary.Build.Tasks.HoistedDefinition.Open.get -> bool
+Optionary.Build.Tasks.HoistedDefinition.Open.set -> void
+Optionary.Build.Tasks.HoistedDefinition.OriginalName.get -> string!
+Optionary.Build.Tasks.HoistedDefinition.Schema.get -> System.Text.Json.Nodes.JsonNode!
+Optionary.Build.Tasks.HoistedDefinition.SectionPath.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Optionary.Build.Tasks.JsoncArray
+Optionary.Build.Tasks.JsoncArray.Items.get -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.JsoncNode!>!
+Optionary.Build.Tasks.JsoncArray.JsoncArray(int start, int end, System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.JsoncNode!>! items, int trailingCommaEnd) -> void
+Optionary.Build.Tasks.JsoncArray.TrailingCommaEnd.get -> int
+Optionary.Build.Tasks.JsoncDocument
+Optionary.Build.Tasks.JsoncDocument.JsoncDocument(string! text, Optionary.Build.Tasks.JsoncNode? root) -> void
+Optionary.Build.Tasks.JsoncDocument.Root.get -> Optionary.Build.Tasks.JsoncNode?
+Optionary.Build.Tasks.JsoncDocument.Text.get -> string!
+Optionary.Build.Tasks.JsoncLiteral
+Optionary.Build.Tasks.JsoncLiteral.JsoncLiteral(int start, int end) -> void
+Optionary.Build.Tasks.JsoncMember
+Optionary.Build.Tasks.JsoncMember.JsoncMember(string! name, int nameStart, Optionary.Build.Tasks.JsoncNode! value) -> void
+Optionary.Build.Tasks.JsoncMember.Name.get -> string!
+Optionary.Build.Tasks.JsoncMember.NameStart.get -> int
+Optionary.Build.Tasks.JsoncMember.Value.get -> Optionary.Build.Tasks.JsoncNode!
+Optionary.Build.Tasks.JsoncNode
+Optionary.Build.Tasks.JsoncNode.End.get -> int
+Optionary.Build.Tasks.JsoncNode.JsoncNode(int start, int end) -> void
+Optionary.Build.Tasks.JsoncNode.Start.get -> int
+Optionary.Build.Tasks.JsoncObject
+Optionary.Build.Tasks.JsoncObject.JsoncObject(int start, int end, System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.JsoncMember!>! members, int trailingCommaEnd) -> void
+Optionary.Build.Tasks.JsoncObject.Members.get -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.JsoncMember!>!
+Optionary.Build.Tasks.JsoncObject.TrailingCommaEnd.get -> int
+Optionary.Build.Tasks.JsoncParser
+Optionary.Build.Tasks.JsoncString
+Optionary.Build.Tasks.JsoncString.JsoncString(int start, int end, string! value) -> void
+Optionary.Build.Tasks.JsoncString.Value.get -> string!
+Optionary.Build.Tasks.SchemaStoreAppSettings
+Optionary.Build.Tasks.SectionNode
+Optionary.Build.Tasks.SectionNode.Children.get -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.SectionNode!>!
+Optionary.Build.Tasks.SectionNode.Fragments.get -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.ConfigurationSchemaFragment!>!
+Optionary.Build.Tasks.SectionNode.Name.get -> string!
+Optionary.Build.Tasks.VsCodeSettingsEditor
+static Optionary.Build.Tasks.AssemblyMetadataReader.Read(string! path, string! keyPrefix) -> System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<string!, string?>>!
+static Optionary.Build.Tasks.CaseInsensitivePattern.For(string! name) -> string!
+static Optionary.Build.Tasks.CaseInsensitivePattern.For(System.Collections.Generic.IEnumerable<string!>! names) -> string!
+static Optionary.Build.Tasks.ConfigurationSchemaDocument.CreateApplicationSchema(System.Collections.Generic.IEnumerable<Optionary.Build.Tasks.ConfigurationSchemaFragment!>! fragments, bool strict, bool includeSchemaStore) -> System.Text.Json.Nodes.JsonObject!
+static Optionary.Build.Tasks.ConfigurationSchemaDocument.CreateLibrarySchema(System.Collections.Generic.IEnumerable<Optionary.Build.Tasks.ConfigurationSchemaFragment!>! fragments) -> System.Text.Json.Nodes.JsonObject?
+static Optionary.Build.Tasks.ConfigurationSchemaDocument.Serialize(System.Text.Json.Nodes.JsonNode! document) -> string!
+static Optionary.Build.Tasks.ConfigurationSchemaDocument.Write(string! path, string! content) -> bool
+static Optionary.Build.Tasks.ConfigurationSchemaFragment.TryParse(string! key, string? value, string! source, out string? problem) -> Optionary.Build.Tasks.ConfigurationSchemaFragment?
+static Optionary.Build.Tasks.ConfigurationSchemaFragments.Read(System.Collections.Generic.IEnumerable<string!>! assemblyPaths, System.Action<string!>! log) -> System.Collections.Generic.IReadOnlyList<Optionary.Build.Tasks.ConfigurationSchemaFragment!>!
+static Optionary.Build.Tasks.EditorSettingsMappings.NormalizePath(string! path) -> string!
+static Optionary.Build.Tasks.EditorSettingsMappings.RelativePath(string! from, string! to) -> string?
+static Optionary.Build.Tasks.EditorSettingsMappings.TryCreate(string! settingsDirectory, string! projectDirectory, string! schemaFile, out Optionary.Build.Tasks.EditorSettingsMappings? mappings, out string! error) -> bool
+static Optionary.Build.Tasks.EditorSettingsScaffold.FindRepositoryRoot(string! directory) -> string?
+static Optionary.Build.Tasks.EditorSettingsScaffold.Run(string! projectDirectory, string! schemaFile, string! settingsDirectory) -> Optionary.Build.Tasks.EditorSettingsScaffoldOutcome
+static Optionary.Build.Tasks.JsoncParser.Parse(string! text) -> Optionary.Build.Tasks.JsoncDocument!
+static Optionary.Build.Tasks.ReadConfigurationSchemaFragmentItems.Escape(string! value) -> string!
+static Optionary.Build.Tasks.SchemaStoreAppSettings.Load() -> System.Text.Json.Nodes.JsonObject!
+static Optionary.Build.Tasks.SectionNode.CreateTree(System.Collections.Generic.IEnumerable<Optionary.Build.Tasks.ConfigurationSchemaFragment!>! fragments) -> Optionary.Build.Tasks.SectionNode!
+static Optionary.Build.Tasks.VsCodeSettingsEditor.Apply(byte[]? original, Optionary.Build.Tasks.EditorSettingsMappings! mappings) -> Optionary.Build.Tasks.EditorSettingsResult
+static Optionary.Build.Tasks.VsCodeSettingsEditor.RenderDocument(Optionary.Build.Tasks.EditorSettingsMappings! mappings, string! newLine, string! indentUnit) -> string!

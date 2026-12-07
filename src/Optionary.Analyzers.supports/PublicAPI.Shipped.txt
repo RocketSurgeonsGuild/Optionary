@@ -1,1 +1,4 @@
 #nullable enable
+Optionary.Analyzers.ConfigurationGenerator
+Optionary.Analyzers.ConfigurationGenerator.ConfigurationGenerator() -> void
+Optionary.Analyzers.ConfigurationGenerator.Initialize(Microsoft.CodeAnalysis.IncrementalGeneratorInitializationContext context) -> void

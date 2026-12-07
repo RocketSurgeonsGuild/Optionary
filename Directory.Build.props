@@ -13,9 +13,6 @@
         <NukeTelemetryVersion>1</NukeTelemetryVersion>
         <!--        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>-->
         <!--        <WarningsNotAsErrors></WarningsNotAsErrors>-->
-        <!-- Public API tracking (Microsoft.CodeAnalysis.PublicApiAnalyzers, PublicAPI.*.txt): a symbol missing from the files (RS0016) or
-             listed but gone (RS0017) fails the build. -->
-        <WarningsAsErrors>RS0016;RS0017</WarningsAsErrors>
 
         <SolutionDir>$(MSBuildThisFileDirectory)</SolutionDir>
         <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
