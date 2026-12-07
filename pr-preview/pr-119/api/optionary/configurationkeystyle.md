@@ -5,7 +5,7 @@
 - Version: `0.2.2-pr.27`
 - Namespace: `Optionary`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-119-merge.Sha.99cc2c8ad8419fb0b8f4455f967991ad2f78cdd4/src/Optionary/ConfigurationKeyStyle.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-119-merge.Sha.93cb3cf62adcc3fb7c109d44c9236ca1d6d05a5a/src/Optionary/ConfigurationKeyStyle.cs)
 
 How [OptionaryAttribute](/Optionary/pr-preview/pr-119/api/optionary/optionaryattribute.md) spells the configuration keys of an options type and of every object type nested in it.
 
