@@ -5,7 +5,7 @@
 - Version: `0.2.2-pr.27`
 - Namespace: `Optionary`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-119-merge.Sha.8ee3f4926bfff1721b34c095e3ca68aeb5196987/src/Optionary/OptionaryAttribute.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-119-merge.Sha.33db517ef374f996522f791a73b598e27d9ef368/src/Optionary/OptionaryAttribute.cs)
 - Inherits: `Attribute`
 
 Declares the configuration section of an options type `T` from the assembly, for types you don't own.
