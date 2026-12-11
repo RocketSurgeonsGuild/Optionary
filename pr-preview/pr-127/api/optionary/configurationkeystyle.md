@@ -2,10 +2,10 @@
 
 - Kind: `enum`
 - Package: [Optionary](/Optionary/pr-preview/pr-127/api/optionary.md)
-- Version: `0.2.2-pr.31`
+- Version: `0.2.2-pr.35`
 - Namespace: `Optionary`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-127-merge.Sha.7dfaee8f1198f04f6b52fc309b3fa14f14fb46a1/src/Optionary/ConfigurationKeyStyle.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-127-merge.Sha.9b7bd43bb987aa06f8b35e44d3b89ec42954cecf/src/Optionary/ConfigurationKeyStyle.cs)
 
 How [OptionaryAttribute](/Optionary/pr-preview/pr-127/api/optionary/optionaryattribute.md) spells the configuration keys of an options type and of every object type nested in it.
 
