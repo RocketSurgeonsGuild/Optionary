@@ -2,10 +2,10 @@
 
 - Kind: `class`
 - Package: [Optionary](/Optionary/pr-preview/pr-142/api/optionary.md)
-- Version: `0.2.2-pr.50`
+- Version: `0.2.2-pr.55`
 - Namespace: `Optionary`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-142-merge.Sha.5d4ea5c68b1a69dc5aab4fee31acabbce7db285d/src/Optionary/OptionaryServiceCollectionExtensions.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-142-merge.Sha.fadd592e2bdf466adf6bae11a4b85f971cd6e599/src/Optionary/OptionaryServiceCollectionExtensions.cs)
 
 Registers strongly-typed configuration classes with the standard `Extensions.Options` pipeline.
 
