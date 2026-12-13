@@ -18,9 +18,9 @@
     <PackageVersion Include="Microsoft.CodeAnalysis.Features" Version="5.12.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="5.12.0" />
     <!-- The MSBuild tasks (src/Optionary.Build.Tasks) compile against these; MSBuild.ProjectCreation brings Microsoft.Build in the build tests. Keep all three on one version. -->
-    <PackageVersion Include="Microsoft.Build" Version="18.12.2" />
-    <PackageVersion Include="Microsoft.Build.Framework" Version="18.12.2" />
-    <PackageVersion Include="Microsoft.Build.Utilities.Core" Version="18.12.2" />
+    <PackageVersion Include="Microsoft.Build" Version="18.13.1" />
+    <PackageVersion Include="Microsoft.Build.Framework" Version="18.13.1" />
+    <PackageVersion Include="Microsoft.Build.Utilities.Core" Version="18.13.1" />
     <PackageVersion Include="MSBuild.ProjectCreation" Version="20.0.1" />
     <!-- Reads the binary logs of the scaffolded builds in Optionary.Build.Tests. -->
     <PackageVersion Include="MSBuild.StructuredLogger.Utils" Version="2.3.269" />
