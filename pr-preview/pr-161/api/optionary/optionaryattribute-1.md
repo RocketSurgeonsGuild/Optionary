@@ -2,10 +2,10 @@
 
 - Kind: `class`
 - Package: [Optionary](/Optionary/pr-preview/pr-161/api/optionary.md)
-- Version: `0.2.3-pr.10`
+- Version: `0.2.3-pr.15`
 - Namespace: `Optionary`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-161-merge.Sha.f4191a977b352cf1c3c9d74d8327c2468c80a0c5/src/Optionary/OptionaryAttribute.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Optionary/blob/Branch.pull-161-merge.Sha.ac8b4e30ad4e0e247c10fa4d18ee301b1711e0f0/src/Optionary/OptionaryAttribute.cs)
 - Inherits: `Attribute`
 
 Declares the configuration section of an options type `T` from the assembly, for types you don't own.
