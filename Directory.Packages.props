@@ -42,7 +42,7 @@
     <PackageVersion Include="Sourcy.Git" Version="1.1.1" />
     <PackageVersion Include="Rocket.Surgery.ModularPipelines.Extensions" Version="0.3.1" />
     <PackageVersion Include="Joinery.Dovetail.ModularPipelines" Version="0.9.2" />
-    <PackageVersion Include="ModularPipelines" Version="4.2.0" />
+    <PackageVersion Include="ModularPipelines" Version="4.2.1" />
     <PackageVersion Include="Specular" Version="0.5.1" />
   </ItemGroup>
   <!--
