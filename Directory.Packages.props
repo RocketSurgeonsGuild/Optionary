@@ -26,8 +26,8 @@
     <PackageVersion Include="MSBuild.StructuredLogger.Utils" Version="2.3.285" />
     <!-- Validates the merged schemas against the draft-07 meta-schema in the tasks' tests (Apache-2.0). -->
     <PackageVersion Include="Corvus.Json.JsonSchema.Draft7" Version="5.8.17" />
-    <PackageVersion Include="ZeroAlloc.Validation" Version="3.0.2" />
-    <PackageVersion Include="ZeroAlloc.Validation.Options" Version="3.0.2" />
+    <PackageVersion Include="ZeroAlloc.Validation" Version="3.2.0" />
+    <PackageVersion Include="ZeroAlloc.Validation.Options" Version="3.2.0" />
     <PackageVersion Include="Bogus" Version="35.6.5" />
     <PackageVersion Include="Rocket.Surgery.Extensions.Testing.TUnit" Version="11.0.3" />
     <PackageVersion Include="Rocket.Surgery.Extensions.Testing.SourceGenerators" Version="11.0.3" />
